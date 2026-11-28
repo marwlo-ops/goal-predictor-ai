@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-11-28T05:15:09.830213+01:00",
+  "updatedAt": "2026-11-28T14:14:45.694545+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 0,
-  "matches": []
+  "count": 1,
+  "matches": [
+    {
+      "id": 564760,
+      "league": "PD",
+      "leagueName": "Primera Division",
+      "home": "Real Betis Balompié",
+      "away": "Rayo Vallecano de Madrid",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "utcDate": "2026-11-28T13:00:00Z",
+      "updatedAt": "2026-11-28T13:13:15Z"
+    }
+  ]
 }
