@@ -1,7 +1,68 @@
 {
-  "updatedAt": "2026-11-29T11:14:58.071357+01:00",
+  "updatedAt": "2026-11-29T19:44:51.946670+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 0,
-  "matches": []
+  "count": 4,
+  "matches": [
+    {
+      "id": 558512,
+      "league": "SA",
+      "leagueName": "Serie A",
+      "home": "AS Roma",
+      "away": "AC Monza",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "utcDate": "2026-11-29T17:00:00Z",
+      "updatedAt": "2026-11-29T18:43:55Z"
+    },
+    {
+      "id": 564758,
+      "league": "PD",
+      "leagueName": "Primera Division",
+      "home": "RC Celta de Vigo",
+      "away": "Villarreal CF",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "utcDate": "2026-11-29T17:30:00Z",
+      "updatedAt": "2026-11-29T18:43:55Z"
+    },
+    {
+      "id": 567363,
+      "league": "PPL",
+      "leagueName": "Primeira Liga",
+      "home": "Gil Vicente FC",
+      "away": "GD Estoril Praia",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "utcDate": "2026-11-29T18:00:00Z",
+      "updatedAt": "2026-11-29T18:43:55Z"
+    },
+    {
+      "id": 565872,
+      "league": "BL1",
+      "leagueName": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "Bayer 04 Leverkusen",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "utcDate": "2026-11-29T18:30:00Z",
+      "updatedAt": "2026-11-29T18:43:55Z"
+    }
+  ]
 }
