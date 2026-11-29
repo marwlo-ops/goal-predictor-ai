@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-11-28T14:24:19.944884+00:00",
+  "generatedAt": "2026-11-29T14:27:03.491099+00:00",
   "source": "Pierwsze zapisane prognozy przedmeczowe porównane z wynikami końcowymi",
   "forecastCount": 329,
-  "resolvedCount": 250,
-  "oneXTwoAccuracy": 55.2,
-  "oneXTwoBrierScore": 0.1966,
+  "resolvedCount": 287,
+  "oneXTwoAccuracy": 54.01,
+  "oneXTwoBrierScore": 0.1977,
   "markets": {
     "awayOver05": {
-      "count": 250,
-      "hitRate": 69.2,
-      "brierScore": 0.2131,
-      "logLoss": 0.621
+      "count": 287,
+      "hitRate": 67.94,
+      "brierScore": 0.2188,
+      "logLoss": 0.6354
     },
     "awayOver15": {
-      "count": 250,
-      "hitRate": 71.2,
-      "brierScore": 0.2103,
-      "logLoss": 0.6102
+      "count": 287,
+      "hitRate": 71.08,
+      "brierScore": 0.211,
+      "logLoss": 0.6118
     },
     "btts": {
-      "count": 250,
-      "hitRate": 53.2,
-      "brierScore": 0.2548,
-      "logLoss": 0.7075
+      "count": 287,
+      "hitRate": 52.61,
+      "brierScore": 0.2562,
+      "logLoss": 0.71
     },
     "homeOver05": {
-      "count": 250,
-      "hitRate": 78.0,
-      "brierScore": 0.1642,
-      "logLoss": 0.507
+      "count": 287,
+      "hitRate": 78.05,
+      "brierScore": 0.1638,
+      "logLoss": 0.5053
     },
     "homeOver15": {
-      "count": 250,
-      "hitRate": 58.4,
-      "brierScore": 0.2374,
-      "logLoss": 0.6669
+      "count": 287,
+      "hitRate": 58.19,
+      "brierScore": 0.2375,
+      "logLoss": 0.6676
     },
     "over15": {
-      "count": 250,
-      "hitRate": 77.6,
-      "brierScore": 0.1708,
-      "logLoss": 0.525
+      "count": 287,
+      "hitRate": 76.66,
+      "brierScore": 0.1774,
+      "logLoss": 0.5413
     },
     "over25": {
-      "count": 250,
-      "hitRate": 57.6,
-      "brierScore": 0.2377,
-      "logLoss": 0.6668
+      "count": 287,
+      "hitRate": 57.49,
+      "brierScore": 0.2382,
+      "logLoss": 0.6678
     },
     "over35": {
-      "count": 250,
-      "hitRate": 69.6,
-      "brierScore": 0.2071,
-      "logLoss": 0.6035
+      "count": 287,
+      "hitRate": 68.29,
+      "brierScore": 0.2098,
+      "logLoss": 0.6099
     }
   },
   "calibration": [
@@ -64,45 +64,45 @@
     },
     {
       "range": "10-20%",
-      "count": 60,
-      "predicted": 16.46,
-      "observed": 15.0
+      "count": 69,
+      "predicted": 16.59,
+      "observed": 14.49
     },
     {
       "range": "20-30%",
-      "count": 324,
-      "predicted": 25.33,
-      "observed": 19.75
+      "count": 374,
+      "predicted": 25.26,
+      "observed": 20.59
     },
     {
       "range": "30-40%",
-      "count": 167,
-      "predicted": 34.97,
-      "observed": 38.32
+      "count": 187,
+      "predicted": 34.92,
+      "observed": 37.43
     },
     {
       "range": "40-50%",
-      "count": 117,
-      "predicted": 44.71,
-      "observed": 53.85
+      "count": 132,
+      "predicted": 44.66,
+      "observed": 52.27
     },
     {
       "range": "50-60%",
-      "count": 51,
-      "predicted": 53.61,
-      "observed": 52.94
+      "count": 66,
+      "predicted": 53.73,
+      "observed": 56.06
     },
     {
       "range": "60-70%",
-      "count": 24,
-      "predicted": 65.03,
-      "observed": 79.17
+      "count": 25,
+      "predicted": 64.94,
+      "observed": 80.0
     },
     {
       "range": "70-80%",
-      "count": 6,
-      "predicted": 72.06,
-      "observed": 66.67
+      "count": 7,
+      "predicted": 72.15,
+      "observed": 57.14
     }
   ],
   "note": "Próba może być mała lub niepełna. Wyniki historyczne nie gwarantują przyszłej skuteczności; prawdopodobieństwa nie są zweryfikowane do momentu zebrania dostatecznej próby."
