@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-11-29T14:27:03.491099+00:00",
+  "generatedAt": "2026-11-30T17:14:30.656710+00:00",
   "source": "Pierwsze zapisane prognozy przedmeczowe porównane z wynikami końcowymi",
   "forecastCount": 329,
-  "resolvedCount": 287,
-  "oneXTwoAccuracy": 54.01,
-  "oneXTwoBrierScore": 0.1977,
+  "resolvedCount": 322,
+  "oneXTwoAccuracy": 53.73,
+  "oneXTwoBrierScore": 0.1982,
   "markets": {
     "awayOver05": {
-      "count": 287,
-      "hitRate": 67.94,
-      "brierScore": 0.2188,
-      "logLoss": 0.6354
+      "count": 322,
+      "hitRate": 68.63,
+      "brierScore": 0.2146,
+      "logLoss": 0.6249
     },
     "awayOver15": {
-      "count": 287,
-      "hitRate": 71.08,
-      "brierScore": 0.211,
-      "logLoss": 0.6118
+      "count": 322,
+      "hitRate": 69.57,
+      "brierScore": 0.2146,
+      "logLoss": 0.6192
     },
     "btts": {
-      "count": 287,
-      "hitRate": 52.61,
-      "brierScore": 0.2562,
-      "logLoss": 0.71
+      "count": 322,
+      "hitRate": 52.17,
+      "brierScore": 0.2564,
+      "logLoss": 0.7099
     },
     "homeOver05": {
-      "count": 287,
-      "hitRate": 78.05,
-      "brierScore": 0.1638,
-      "logLoss": 0.5053
+      "count": 322,
+      "hitRate": 78.26,
+      "brierScore": 0.1641,
+      "logLoss": 0.5068
     },
     "homeOver15": {
-      "count": 287,
-      "hitRate": 58.19,
-      "brierScore": 0.2375,
-      "logLoss": 0.6676
+      "count": 322,
+      "hitRate": 58.39,
+      "brierScore": 0.2371,
+      "logLoss": 0.6667
     },
     "over15": {
-      "count": 287,
-      "hitRate": 76.66,
-      "brierScore": 0.1774,
-      "logLoss": 0.5413
+      "count": 322,
+      "hitRate": 77.64,
+      "brierScore": 0.1734,
+      "logLoss": 0.5325
     },
     "over25": {
-      "count": 287,
-      "hitRate": 57.49,
-      "brierScore": 0.2382,
-      "logLoss": 0.6678
+      "count": 322,
+      "hitRate": 57.45,
+      "brierScore": 0.2402,
+      "logLoss": 0.6722
     },
     "over35": {
-      "count": 287,
-      "hitRate": 68.29,
-      "brierScore": 0.2098,
-      "logLoss": 0.6099
+      "count": 322,
+      "hitRate": 68.63,
+      "brierScore": 0.213,
+      "logLoss": 0.6176
     }
   },
   "calibration": [
@@ -64,39 +64,39 @@
     },
     {
       "range": "10-20%",
-      "count": 69,
-      "predicted": 16.59,
-      "observed": 14.49
+      "count": 75,
+      "predicted": 16.64,
+      "observed": 14.67
     },
     {
       "range": "20-30%",
-      "count": 374,
-      "predicted": 25.26,
-      "observed": 20.59
+      "count": 415,
+      "predicted": 25.24,
+      "observed": 20.72
     },
     {
       "range": "30-40%",
-      "count": 187,
-      "predicted": 34.92,
-      "observed": 37.43
+      "count": 220,
+      "predicted": 34.9,
+      "observed": 36.82
     },
     {
       "range": "40-50%",
-      "count": 132,
-      "predicted": 44.66,
-      "observed": 52.27
+      "count": 147,
+      "predicted": 44.48,
+      "observed": 52.38
     },
     {
       "range": "50-60%",
-      "count": 66,
-      "predicted": 53.73,
-      "observed": 56.06
+      "count": 74,
+      "predicted": 53.94,
+      "observed": 55.41
     },
     {
       "range": "60-70%",
-      "count": 25,
-      "predicted": 64.94,
-      "observed": 80.0
+      "count": 27,
+      "predicted": 64.99,
+      "observed": 81.48
     },
     {
       "range": "70-80%",
