@@ -1,76 +1,8 @@
 {
-  "generatedAt": "2026-12-01T21:58:50.547541+01:00",
+  "generatedAt": "2026-12-02T17:45:42.552759+01:00",
   "source": "Sportmonks Football API v3",
-  "count": 47,
+  "count": 46,
   "fixtures": [
-    {
-      "fixtureId": 19722079,
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "homeId": 117,
-      "awayId": 116,
-      "kickoff": "2026-12-01T21:00:00+01:00",
-      "date": "2026-12-01",
-      "time": "21:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Half Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 1,
-          "participantId": 116
-        },
-        {
-          "type": "Corners",
-          "value": 3,
-          "participantId": 117
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 48,
-          "participantId": 116
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 52,
-          "participantId": 117
-        }
-      ],
-      "source": "Sportmonks"
-    },
     {
       "fixtureId": 19722076,
       "home": "Manchester City",
@@ -810,18 +742,6 @@
   ],
   "diagnostics": [
     {
-      "date": "2026-12-01",
-      "count": 1,
-      "parsed": 1,
-      "pages": [
-        {
-          "page": 1,
-          "count": 1
-        }
-      ],
-      "ok": true
-    },
-    {
       "date": "2026-12-02",
       "count": 14,
       "parsed": 14,
@@ -889,6 +809,18 @@
         {
           "page": 1,
           "count": 2
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0,
+      "parsed": 0,
+      "pages": [
+        {
+          "page": 1,
+          "count": 0
         }
       ],
       "ok": true
