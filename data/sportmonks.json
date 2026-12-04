@@ -1,55 +1,8 @@
 {
-  "generatedAt": "2026-12-03T19:47:34.368645+01:00",
+  "generatedAt": "2026-12-04T10:55:29.842268+01:00",
   "source": "Sportmonks Football API v3",
-  "count": 32,
+  "count": 31,
   "fixtures": [
-    {
-      "fixtureId": 19722074,
-      "home": "Tottenham Hotspur",
-      "away": "Fulham",
-      "homeId": 6,
-      "awayId": 11,
-      "kickoff": "2026-12-03T21:00:00+01:00",
-      "date": "2026-12-03",
-      "time": "21:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Not Started",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        }
-      ],
-      "statistics": [],
-      "source": "Sportmonks"
-    },
     {
       "fixtureId": 19735098,
       "home": "FC Bayern München",
@@ -549,18 +502,6 @@
   ],
   "diagnostics": [
     {
-      "date": "2026-12-03",
-      "count": 1,
-      "parsed": 1,
-      "pages": [
-        {
-          "page": 1,
-          "count": 1
-        }
-      ],
-      "ok": true
-    },
-    {
       "date": "2026-12-04",
       "count": 1,
       "parsed": 1,
@@ -622,6 +563,18 @@
     },
     {
       "date": "2026-12-09",
+      "count": 0,
+      "parsed": 0,
+      "pages": [
+        {
+          "page": 1,
+          "count": 0
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-10",
       "count": 0,
       "parsed": 0,
       "pages": [
