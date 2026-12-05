@@ -1,10 +1,87 @@
 {
-  "updatedAt": "2026-12-04T07:14:18.740853+01:00",
-  "dateFrom": "2026-11-27",
-  "dateTo": "2026-12-04",
+  "updatedAt": "2026-12-05T15:36:04.813617+01:00",
+  "dateFrom": "2026-11-28",
+  "dateTo": "2026-12-05",
   "source": "football-data.org",
-  "count": 546,
+  "count": 553,
   "matches": [
+    {
+      "id": 567365,
+      "date": "2026-12-04T20:15:00Z",
+      "league": "PPL",
+      "leagueName": "Primeira Liga",
+      "home": "Sporting Clube de Portugal",
+      "away": "CS Marítimo",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "status": "FINISHED"
+    },
+    {
+      "id": 564770,
+      "date": "2026-12-04T20:00:00Z",
+      "league": "PD",
+      "leagueName": "Primera Division",
+      "home": "Deportivo Alavés",
+      "away": "RCD Espanyol de Barcelona",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "status": "FINISHED"
+    },
+    {
+      "id": 561979,
+      "date": "2026-12-04T20:00:00Z",
+      "league": "ELC",
+      "leagueName": "Championship",
+      "home": "Sheffield United FC",
+      "away": "West Ham United FC",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "status": "FINISHED"
+    },
+    {
+      "id": 559609,
+      "date": "2026-12-04T19:45:00Z",
+      "league": "FL1",
+      "leagueName": "Ligue 1",
+      "home": "Toulouse FC",
+      "away": "Paris Saint-Germain FC",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "status": "FINISHED"
+    },
+    {
+      "id": 558502,
+      "date": "2026-12-04T19:45:00Z",
+      "league": "SA",
+      "leagueName": "Serie A",
+      "home": "Bologna FC 1909",
+      "away": "AS Roma",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "status": "FINISHED"
+    },
+    {
+      "id": 565882,
+      "date": "2026-12-04T19:30:00Z",
+      "league": "BL1",
+      "leagueName": "Bundesliga",
+      "home": "FC Bayern München",
+      "away": "SC Paderborn 07",
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "status": "FINISHED"
+    },
+    {
+      "id": 558812,
+      "date": "2026-12-04T19:00:00Z",
+      "league": "DED",
+      "leagueName": "Eredivisie",
+      "home": "Telstar 1963",
+      "away": "FC Groningen",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "status": "FINISHED"
+    },
     {
       "id": 560662,
       "date": "2026-12-03T20:00:00Z",
