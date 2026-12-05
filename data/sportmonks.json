@@ -1,55 +1,8 @@
 {
-  "generatedAt": "2026-12-04T20:00:04.839245+01:00",
+  "generatedAt": "2026-12-05T02:45:38.044406+01:00",
   "source": "Sportmonks Football API v3",
   "count": 31,
   "fixtures": [
-    {
-      "fixtureId": 19735098,
-      "home": "FC Bayern München",
-      "away": "Paderborn",
-      "homeId": 503,
-      "awayId": 2642,
-      "kickoff": "2026-12-04T20:30:00+01:00",
-      "date": "2026-12-04",
-      "time": "20:30",
-      "league": "Bundesliga",
-      "leagueId": 82,
-      "status": "Not Started",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        }
-      ],
-      "statistics": [],
-      "source": "Sportmonks"
-    },
     {
       "fixtureId": 19722070,
       "home": "Chelsea",
@@ -529,21 +482,25 @@
       "scores": [],
       "statistics": [],
       "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735084,
+      "home": "Hamburger SV",
+      "away": "Schalke 04",
+      "homeId": 2708,
+      "awayId": 67,
+      "kickoff": "2026-12-11T20:30:00+01:00",
+      "date": "2026-12-11",
+      "time": "20:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
     }
   ],
   "diagnostics": [
-    {
-      "date": "2026-12-04",
-      "count": 1,
-      "parsed": 1,
-      "pages": [
-        {
-          "page": 1,
-          "count": 1
-        }
-      ],
-      "ok": true
-    },
     {
       "date": "2026-12-05",
       "count": 19,
@@ -612,6 +569,18 @@
         {
           "page": 1,
           "count": 0
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-11",
+      "count": 1,
+      "parsed": 1,
+      "pages": [
+        {
+          "page": 1,
+          "count": 1
         }
       ],
       "ok": true
