@@ -1,1649 +1,8 @@
 {
-  "generatedAt": "2026-12-05T19:57:04.240027+01:00",
+  "generatedAt": "2026-12-06T01:56:09.347444+01:00",
   "source": "Sportmonks Football API v3",
-  "count": 31,
+  "count": 24,
   "fixtures": [
-    {
-      "fixtureId": 19722070,
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "homeId": 18,
-      "awayId": 8,
-      "kickoff": "2026-12-05T13:30:00+01:00",
-      "date": "2026-12-05",
-      "time": "13:30",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 3
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 3
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 2
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 3,
-          "participantId": 8
-        },
-        {
-          "type": "Corners",
-          "value": 7,
-          "participantId": 18
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 46,
-          "participantId": 8
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 54,
-          "participantId": 18
-        },
-        {
-          "type": "Redcards",
-          "value": 0,
-          "participantId": 8
-        },
-        {
-          "type": "Redcards",
-          "value": 0,
-          "participantId": 18
-        },
-        {
-          "type": "Yellowcards",
-          "value": 4,
-          "participantId": 8
-        },
-        {
-          "type": "Yellowcards",
-          "value": 4,
-          "participantId": 18
-        },
-        {
-          "type": "Yellowred Cards",
-          "value": 1,
-          "participantId": 8
-        },
-        {
-          "type": "Yellowred Cards",
-          "value": 0,
-          "participantId": 18
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19735092,
-      "home": "FC Union Berlin",
-      "away": "Hamburger SV",
-      "homeId": 1079,
-      "awayId": 2708,
-      "kickoff": "2026-12-05T15:30:00+01:00",
-      "date": "2026-12-05",
-      "time": "15:30",
-      "league": "Bundesliga",
-      "leagueId": 82,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 2
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 4,
-          "participantId": 2708
-        },
-        {
-          "type": "Corners",
-          "value": 3,
-          "participantId": 1079
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 51,
-          "participantId": 2708
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 49,
-          "participantId": 1079
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 2708
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 1079
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19735093,
-      "home": "FC Augsburg",
-      "away": "FC Köln",
-      "homeId": 90,
-      "awayId": 3320,
-      "kickoff": "2026-12-05T15:30:00+01:00",
-      "date": "2026-12-05",
-      "time": "15:30",
-      "league": "Bundesliga",
-      "leagueId": 82,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 0
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 2,
-          "participantId": 3320
-        },
-        {
-          "type": "Corners",
-          "value": 7,
-          "participantId": 90
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 55,
-          "participantId": 3320
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 45,
-          "participantId": 90
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 3320
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 90
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19735095,
-      "home": "SC Freiburg",
-      "away": "TSG Hoffenheim",
-      "homeId": 3543,
-      "awayId": 2726,
-      "kickoff": "2026-12-05T15:30:00+01:00",
-      "date": "2026-12-05",
-      "time": "15:30",
-      "league": "Bundesliga",
-      "leagueId": 82,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 0
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 5,
-          "participantId": 2726
-        },
-        {
-          "type": "Corners",
-          "value": 3,
-          "participantId": 3543
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 47,
-          "participantId": 2726
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 53,
-          "participantId": 3543
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 2726
-        },
-        {
-          "type": "Yellowcards",
-          "value": 3,
-          "participantId": 3543
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19735096,
-      "home": "Bayer 04 Leverkusen",
-      "away": "Borussia Mönchengladbach",
-      "homeId": 3321,
-      "awayId": 683,
-      "kickoff": "2026-12-05T15:30:00+01:00",
-      "date": "2026-12-05",
-      "time": "15:30",
-      "league": "Bundesliga",
-      "leagueId": 82,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 3
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 3
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 3
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 2,
-          "participantId": 683
-        },
-        {
-          "type": "Corners",
-          "value": 14,
-          "participantId": 3321
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 28,
-          "participantId": 683
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 72,
-          "participantId": 3321
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 683
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 3321
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19735097,
-      "home": "RB Leipzig",
-      "away": "FSV Mainz 05",
-      "homeId": 277,
-      "awayId": 794,
-      "kickoff": "2026-12-05T15:30:00+01:00",
-      "date": "2026-12-05",
-      "time": "15:30",
-      "league": "Bundesliga",
-      "leagueId": 82,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 3
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 3
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 2
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 6,
-          "participantId": 794
-        },
-        {
-          "type": "Corners",
-          "value": 6,
-          "participantId": 277
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 38,
-          "participantId": 794
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 62,
-          "participantId": 277
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 794
-        },
-        {
-          "type": "Yellowcards",
-          "value": 0,
-          "participantId": 277
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722068,
-      "home": "Leeds United",
-      "away": "Ipswich Town",
-      "homeId": 71,
-      "awayId": 116,
-      "kickoff": "2026-12-05T16:00:00+01:00",
-      "date": "2026-12-05",
-      "time": "16:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 2,
-          "participantId": 116
-        },
-        {
-          "type": "Corners",
-          "value": 3,
-          "participantId": 71
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 42,
-          "participantId": 116
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 58,
-          "participantId": 71
-        },
-        {
-          "type": "Yellowcards",
-          "value": 3,
-          "participantId": 116
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 71
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722072,
-      "home": "Aston Villa",
-      "away": "Crystal Palace",
-      "homeId": 15,
-      "awayId": 51,
-      "kickoff": "2026-12-05T16:00:00+01:00",
-      "date": "2026-12-05",
-      "time": "16:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 3
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 3
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 3
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 3
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 3
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 3
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 0
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 0,
-          "participantId": 51
-        },
-        {
-          "type": "Corners",
-          "value": 12,
-          "participantId": 15
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 32,
-          "participantId": 51
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 68,
-          "participantId": 15
-        },
-        {
-          "type": "Yellowcards",
-          "value": 5,
-          "participantId": 51
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 15
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722073,
-      "home": "AFC Bournemouth",
-      "away": "Hull City",
-      "homeId": 52,
-      "awayId": 22,
-      "kickoff": "2026-12-05T16:00:00+01:00",
-      "date": "2026-12-05",
-      "time": "16:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 2
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 0
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 2,
-          "participantId": 22
-        },
-        {
-          "type": "Corners",
-          "value": 13,
-          "participantId": 52
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 27,
-          "participantId": 22
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 73,
-          "participantId": 52
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 22
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 52
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722723,
-      "home": "Motherwell",
-      "away": "Kilmarnock",
-      "homeId": 309,
-      "awayId": 180,
-      "kickoff": "2026-12-05T16:00:00+01:00",
-      "date": "2026-12-05",
-      "time": "16:00",
-      "league": "Premiership",
-      "leagueId": 501,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 0
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 1,
-          "participantId": 180
-        },
-        {
-          "type": "Corners",
-          "value": 5,
-          "participantId": 309
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 39,
-          "participantId": 180
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 61,
-          "participantId": 309
-        },
-        {
-          "type": "Redcards",
-          "value": 0,
-          "participantId": 180
-        },
-        {
-          "type": "Redcards",
-          "value": 1,
-          "participantId": 309
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 180
-        },
-        {
-          "type": "Yellowcards",
-          "value": 3,
-          "participantId": 309
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722725,
-      "home": "Dundee",
-      "away": "Falkirk",
-      "homeId": 284,
-      "awayId": 770,
-      "kickoff": "2026-12-05T16:00:00+01:00",
-      "date": "2026-12-05",
-      "time": "16:00",
-      "league": "Premiership",
-      "leagueId": 501,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 0
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 6,
-          "participantId": 770
-        },
-        {
-          "type": "Corners",
-          "value": 7,
-          "participantId": 284
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 52,
-          "participantId": 770
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 48,
-          "participantId": 284
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 770
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 284
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722726,
-      "home": "Celtic",
-      "away": "St. Johnstone",
-      "homeId": 53,
-      "awayId": 734,
-      "kickoff": "2026-12-05T16:00:00+01:00",
-      "date": "2026-12-05",
-      "time": "16:00",
-      "league": "Premiership",
-      "leagueId": 501,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 5
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 5
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 5
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 2,
-          "participantId": 734
-        },
-        {
-          "type": "Corners",
-          "value": 12,
-          "participantId": 53
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 32,
-          "participantId": 734
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 68,
-          "participantId": 53
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722727,
-      "home": "Aberdeen",
-      "away": "Dundee United",
-      "homeId": 273,
-      "awayId": 282,
-      "kickoff": "2026-12-05T16:00:00+01:00",
-      "date": "2026-12-05",
-      "time": "16:00",
-      "league": "Premiership",
-      "leagueId": 501,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 2
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 2
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 9,
-          "participantId": 282
-        },
-        {
-          "type": "Corners",
-          "value": 8,
-          "participantId": 273
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 55,
-          "participantId": 282
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 45,
-          "participantId": 273
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 282
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 273
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19713825,
-      "home": "AGF",
-      "away": "Randers FC",
-      "homeId": 2905,
-      "awayId": 2356,
-      "kickoff": "2026-12-05T17:00:00+01:00",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "league": "Superliga",
-      "leagueId": 271,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 2
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 2
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 3,
-          "participantId": 2356
-        },
-        {
-          "type": "Corners",
-          "value": 9,
-          "participantId": 2905
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 30,
-          "participantId": 2356
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 70,
-          "participantId": 2905
-        },
-        {
-          "type": "Yellowcards",
-          "value": 4,
-          "participantId": 2356
-        },
-        {
-          "type": "Yellowcards",
-          "value": 0,
-          "participantId": 2905
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722067,
-      "home": "Manchester United",
-      "away": "Coventry City",
-      "homeId": 14,
-      "awayId": 117,
-      "kickoff": "2026-12-05T17:35:00+01:00",
-      "date": "2026-12-05",
-      "time": "17:35",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 3
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 3
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 3
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 5,
-          "participantId": 117
-        },
-        {
-          "type": "Corners",
-          "value": 4,
-          "participantId": 14
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 43,
-          "participantId": 117
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 57,
-          "participantId": 14
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 117
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 14
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19735094,
-      "home": "Eintracht Frankfurt",
-      "away": "Werder Bremen",
-      "homeId": 366,
-      "awayId": 82,
-      "kickoff": "2026-12-05T18:30:00+01:00",
-      "date": "2026-12-05",
-      "time": "18:30",
-      "league": "Bundesliga",
-      "leagueId": 82,
-      "status": "2nd Half",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 1,
-          "participantId": 82
-        },
-        {
-          "type": "Corners",
-          "value": 10,
-          "participantId": 366
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 33,
-          "participantId": 82
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 67,
-          "participantId": 366
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 82
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 366
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722065,
-      "home": "Nottingham Forest",
-      "away": "Brighton & Hove Albion",
-      "homeId": 63,
-      "awayId": 78,
-      "kickoff": "2026-12-05T18:30:00+01:00",
-      "date": "2026-12-05",
-      "time": "18:30",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "2nd Half",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 0
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 2,
-          "participantId": 78
-        },
-        {
-          "type": "Corners",
-          "value": 4,
-          "participantId": 63
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 65,
-          "participantId": 78
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 35,
-          "participantId": 63
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722722,
-      "home": "St. Mirren",
-      "away": "Hearts",
-      "homeId": 496,
-      "awayId": 314,
-      "kickoff": "2026-12-05T18:30:00+01:00",
-      "date": "2026-12-05",
-      "time": "18:30",
-      "league": "Premiership",
-      "leagueId": 501,
-      "status": "2nd Half",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 3
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 3
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 0
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 4,
-          "participantId": 314
-        },
-        {
-          "type": "Corners",
-          "value": 0,
-          "participantId": 496
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 58,
-          "participantId": 314
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 42,
-          "participantId": 496
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 314
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 496
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722071,
-      "home": "Brentford",
-      "away": "Manchester City",
-      "homeId": 236,
-      "awayId": 9,
-      "kickoff": "2026-12-05T21:00:00+01:00",
-      "date": "2026-12-05",
-      "time": "21:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Not Started",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 0
-        }
-      ],
-      "statistics": [],
-      "source": "Sportmonks"
-    },
     {
       "fixtureId": 19713823,
       "home": "Nordsjælland",
@@ -1835,21 +194,201 @@
       "scores": [],
       "statistics": [],
       "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735081,
+      "home": "Paderborn",
+      "away": "Elversberg",
+      "homeId": 2642,
+      "awayId": 3588,
+      "kickoff": "2026-12-12T15:30:00+01:00",
+      "date": "2026-12-12",
+      "time": "15:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735083,
+      "home": "FC Köln",
+      "away": "RB Leipzig",
+      "homeId": 3320,
+      "awayId": 277,
+      "kickoff": "2026-12-12T15:30:00+01:00",
+      "date": "2026-12-12",
+      "time": "15:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735088,
+      "home": "VfB Stuttgart",
+      "away": "FC Union Berlin",
+      "homeId": 3319,
+      "awayId": 1079,
+      "kickoff": "2026-12-12T15:30:00+01:00",
+      "date": "2026-12-12",
+      "time": "15:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735089,
+      "home": "Borussia Dortmund",
+      "away": "FC Augsburg",
+      "homeId": 68,
+      "awayId": 90,
+      "kickoff": "2026-12-12T15:30:00+01:00",
+      "date": "2026-12-12",
+      "time": "15:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722056,
+      "home": "Liverpool",
+      "away": "Leeds United",
+      "homeId": 8,
+      "awayId": 71,
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "date": "2026-12-12",
+      "time": "16:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722057,
+      "home": "Ipswich Town",
+      "away": "Newcastle United",
+      "homeId": 116,
+      "awayId": 20,
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "date": "2026-12-12",
+      "time": "16:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722059,
+      "home": "Fulham",
+      "away": "Brentford",
+      "homeId": 11,
+      "awayId": 236,
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "date": "2026-12-12",
+      "time": "16:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722717,
+      "home": "Kilmarnock",
+      "away": "Dundee",
+      "homeId": 180,
+      "awayId": 284,
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "date": "2026-12-12",
+      "time": "16:00",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722719,
+      "home": "Falkirk",
+      "away": "Aberdeen",
+      "homeId": 770,
+      "awayId": 273,
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "date": "2026-12-12",
+      "time": "16:00",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722720,
+      "home": "Dundee United",
+      "away": "St. Mirren",
+      "homeId": 282,
+      "awayId": 496,
+      "kickoff": "2026-12-12T16:00:00+01:00",
+      "date": "2026-12-12",
+      "time": "16:00",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735085,
+      "home": "Borussia Mönchengladbach",
+      "away": "Eintracht Frankfurt",
+      "homeId": 683,
+      "awayId": 366,
+      "kickoff": "2026-12-12T18:30:00+01:00",
+      "date": "2026-12-12",
+      "time": "18:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722055,
+      "home": "Manchester City",
+      "away": "Chelsea",
+      "homeId": 9,
+      "awayId": 18,
+      "kickoff": "2026-12-12T18:30:00+01:00",
+      "date": "2026-12-12",
+      "time": "18:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
     }
   ],
   "diagnostics": [
-    {
-      "date": "2026-12-05",
-      "count": 19,
-      "parsed": 19,
-      "pages": [
-        {
-          "page": 1,
-          "count": 19
-        }
-      ],
-      "ok": true
-    },
     {
       "date": "2026-12-06",
       "count": 9,
@@ -1918,6 +457,18 @@
         {
           "page": 1,
           "count": 1
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-12",
+      "count": 12,
+      "parsed": 12,
+      "pages": [
+        {
+          "page": 1,
+          "count": 12
         }
       ],
       "ok": true
