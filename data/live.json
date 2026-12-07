@@ -1,38 +1,7 @@
 {
-  "updatedAt": "2026-12-06T20:09:21.056488+01:00",
+  "updatedAt": "2026-12-07T02:12:18.528729+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 2,
-  "matches": [
-    {
-      "id": 564774,
-      "league": "PD",
-      "leagueName": "Primera Division",
-      "home": "Getafe CF",
-      "away": "Valencia CF",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "utcDate": "2026-12-06T17:30:00Z",
-      "updatedAt": "2026-12-06T19:08:27Z"
-    },
-    {
-      "id": 567370,
-      "league": "PPL",
-      "leagueName": "Primeira Liga",
-      "home": "GD Estoril Praia",
-      "away": "Vitória SC",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "utcDate": "2026-12-06T18:00:00Z",
-      "updatedAt": "2026-12-06T18:55:07Z"
-    }
-  ]
+  "count": 0,
+  "matches": []
 }
