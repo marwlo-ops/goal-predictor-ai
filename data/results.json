@@ -1,10 +1,54 @@
 {
-  "updatedAt": "2026-12-07T18:22:51.362430+01:00",
-  "dateFrom": "2026-11-30",
-  "dateTo": "2026-12-07",
+  "updatedAt": "2026-12-08T17:58:42.525501+01:00",
+  "dateFrom": "2026-12-01",
+  "dateTo": "2026-12-08",
   "source": "football-data.org",
-  "count": 619,
+  "count": 623,
   "matches": [
+    {
+      "id": 567367,
+      "date": "2026-12-07T20:15:00Z",
+      "league": "PPL",
+      "leagueName": "Primeira Liga",
+      "home": "FC Alverca",
+      "away": "Moreirense FC",
+      "homeGoals": 4,
+      "awayGoals": 2,
+      "status": "FINISHED"
+    },
+    {
+      "id": 564769,
+      "date": "2026-12-07T20:00:00Z",
+      "league": "PD",
+      "leagueName": "Primera Division",
+      "home": "Sevilla FC",
+      "away": "Málaga CF",
+      "homeGoals": 6,
+      "awayGoals": 1,
+      "status": "FINISHED"
+    },
+    {
+      "id": 558503,
+      "date": "2026-12-07T19:45:00Z",
+      "league": "SA",
+      "leagueName": "Serie A",
+      "home": "ACF Fiorentina",
+      "away": "Cagliari Calcio",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "status": "FINISHED"
+    },
+    {
+      "id": 558506,
+      "date": "2026-12-07T17:30:00Z",
+      "league": "SA",
+      "leagueName": "Serie A",
+      "home": "Venezia FC",
+      "away": "US Sassuolo Calcio",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "status": "FINISHED"
+    },
     {
       "id": 567373,
       "date": "2026-12-06T20:30:00Z",
