@@ -1,204 +1,8 @@
 {
-  "generatedAt": "2026-12-07T22:48:38.142148+01:00",
+  "generatedAt": "2026-12-08T08:38:53.709809+01:00",
   "source": "Sportmonks Football API v3",
-  "count": 24,
+  "count": 23,
   "fixtures": [
-    {
-      "fixtureId": 19713827,
-      "home": "Viborg FF",
-      "away": "Sønderjyske Fodbold",
-      "homeId": 2447,
-      "awayId": 390,
-      "kickoff": "2026-12-07T19:00:00+01:00",
-      "date": "2026-12-07",
-      "time": "19:00",
-      "league": "Superliga",
-      "leagueId": 271,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 0
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 5,
-          "participantId": 390
-        },
-        {
-          "type": "Corners",
-          "value": 6,
-          "participantId": 2447
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 50,
-          "participantId": 390
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 50,
-          "participantId": 2447
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 390
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 2447
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722724,
-      "home": "Hibernian",
-      "away": "Rangers",
-      "homeId": 66,
-      "awayId": 62,
-      "kickoff": "2026-12-07T21:00:00+01:00",
-      "date": "2026-12-07",
-      "time": "21:00",
-      "league": "Premiership",
-      "leagueId": 501,
-      "status": "2nd Half",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 2
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 0
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 6,
-          "participantId": 62
-        },
-        {
-          "type": "Corners",
-          "value": 6,
-          "participantId": 66
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 61,
-          "participantId": 62
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 39,
-          "participantId": 66
-        },
-        {
-          "type": "Redcards",
-          "value": 0,
-          "participantId": 62
-        },
-        {
-          "type": "Redcards",
-          "value": 0,
-          "participantId": 66
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 62
-        },
-        {
-          "type": "Yellowcards",
-          "value": 4,
-          "participantId": 66
-        },
-        {
-          "type": "Yellowred Cards",
-          "value": 1,
-          "participantId": 62
-        },
-        {
-          "type": "Yellowred Cards",
-          "value": 0,
-          "participantId": 66
-        }
-      ],
-      "source": "Sportmonks"
-    },
     {
       "fixtureId": 19735084,
       "home": "Hamburger SV",
@@ -550,21 +354,25 @@
       "scores": [],
       "statistics": [],
       "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722058,
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "homeId": 22,
+      "awayId": 6,
+      "kickoff": "2026-12-14T21:00:00+01:00",
+      "date": "2026-12-14",
+      "time": "21:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
     }
   ],
   "diagnostics": [
-    {
-      "date": "2026-12-07",
-      "count": 2,
-      "parsed": 2,
-      "pages": [
-        {
-          "page": 1,
-          "count": 2
-        }
-      ],
-      "ok": true
-    },
     {
       "date": "2026-12-08",
       "count": 0,
@@ -633,6 +441,18 @@
         {
           "page": 1,
           "count": 9
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-14",
+      "count": 1,
+      "parsed": 1,
+      "pages": [
+        {
+          "page": 1,
+          "count": 1
         }
       ],
       "ok": true
