@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:46:50.909569+01:00",
+  "generatedAt": "2026-12-09T05:45:03.961322+01:00",
   "source": "Sportmonks Football API v3",
   "count": 23,
   "fixtures": [
@@ -374,18 +374,6 @@
   ],
   "diagnostics": [
     {
-      "date": "2026-12-08",
-      "count": 0,
-      "parsed": 0,
-      "pages": [
-        {
-          "page": 1,
-          "count": 0
-        }
-      ],
-      "ok": true
-    },
-    {
       "date": "2026-12-09",
       "count": 0,
       "parsed": 0,
@@ -453,6 +441,18 @@
         {
           "page": 1,
           "count": 1
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-15",
+      "count": 0,
+      "parsed": 0,
+      "pages": [
+        {
+          "page": 1,
+          "count": 0
         }
       ],
       "ok": true
