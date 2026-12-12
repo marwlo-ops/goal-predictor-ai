@@ -1,24 +1,8 @@
 {
-  "generatedAt": "2026-12-11T19:02:18.913053+01:00",
+  "generatedAt": "2026-12-12T10:28:00.563550+01:00",
   "source": "Sportmonks Football API v3",
   "count": 23,
   "fixtures": [
-    {
-      "fixtureId": 19735084,
-      "home": "Hamburger SV",
-      "away": "Schalke 04",
-      "homeId": 2708,
-      "awayId": 67,
-      "kickoff": "2026-12-11T20:30:00+01:00",
-      "date": "2026-12-11",
-      "time": "20:30",
-      "league": "Bundesliga",
-      "leagueId": 82,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
-      "source": "Sportmonks"
-    },
     {
       "fixtureId": 19735081,
       "home": "Paderborn",
@@ -370,21 +354,25 @@
       "scores": [],
       "statistics": [],
       "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735080,
+      "home": "FC Bayern München",
+      "away": "Werder Bremen",
+      "homeId": 503,
+      "awayId": 82,
+      "kickoff": "2026-12-18T20:30:00+01:00",
+      "date": "2026-12-18",
+      "time": "20:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
     }
   ],
   "diagnostics": [
-    {
-      "date": "2026-12-11",
-      "count": 1,
-      "parsed": 1,
-      "pages": [
-        {
-          "page": 1,
-          "count": 1
-        }
-      ],
-      "ok": true
-    },
     {
       "date": "2026-12-12",
       "count": 12,
@@ -453,6 +441,18 @@
         {
           "page": 1,
           "count": 0
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-18",
+      "count": 1,
+      "parsed": 1,
+      "pages": [
+        {
+          "page": 1,
+          "count": 1
         }
       ],
       "ok": true
