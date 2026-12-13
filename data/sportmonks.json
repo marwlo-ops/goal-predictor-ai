@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:33:41.511579+01:00",
+  "generatedAt": "2026-12-13T16:00:05.670597+01:00",
   "source": "Sportmonks Football API v3",
   "count": 25,
   "fixtures": [
@@ -14,9 +14,61 @@
       "time": "15:00",
       "league": "Premier League",
       "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Half Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 1
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 2,
+          "participantId": 63
+        },
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 3
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 60,
+          "participantId": 63
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 40,
+          "participantId": 3
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -30,9 +82,71 @@
       "time": "15:00",
       "league": "Premier League",
       "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Half Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 13
+        },
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 78
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 41,
+          "participantId": 13
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 59,
+          "participantId": 78
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 13
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 78
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -46,9 +160,61 @@
       "time": "15:00",
       "league": "Premier League",
       "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Half Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 1
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 4,
+          "participantId": 52
+        },
+        {
+          "type": "Corners",
+          "value": 2,
+          "participantId": 19
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 44,
+          "participantId": 52
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 56,
+          "participantId": 19
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -62,9 +228,61 @@
       "time": "15:30",
       "league": "Bundesliga",
       "leagueId": 82,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "1st Half",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 1
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 2,
+          "participantId": 3543
+        },
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 794
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 68,
+          "participantId": 3543
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 32,
+          "participantId": 794
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -79,8 +297,50 @@
       "league": "Premiership",
       "leagueId": 501,
       "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Ball Possession %",
+          "value": 50,
+          "participantId": 309
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 50,
+          "participantId": 314
+        }
+      ],
       "source": "Sportmonks"
     },
     {
