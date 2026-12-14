@@ -1,412 +1,8 @@
 {
-  "generatedAt": "2026-12-13T16:00:05.670597+01:00",
+  "generatedAt": "2026-12-14T06:38:37.377955+01:00",
   "source": "Sportmonks Football API v3",
   "count": 25,
   "fixtures": [
-    {
-      "fixtureId": 19722054,
-      "home": "Sunderland",
-      "away": "Nottingham Forest",
-      "homeId": 3,
-      "awayId": 63,
-      "kickoff": "2026-12-13T15:00:00+01:00",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Half Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 2,
-          "participantId": 63
-        },
-        {
-          "type": "Corners",
-          "value": 1,
-          "participantId": 3
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 60,
-          "participantId": 63
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 40,
-          "participantId": 3
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722062,
-      "home": "Brighton & Hove Albion",
-      "away": "Everton",
-      "homeId": 78,
-      "awayId": 13,
-      "kickoff": "2026-12-13T15:00:00+01:00",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Half Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 1,
-          "participantId": 13
-        },
-        {
-          "type": "Corners",
-          "value": 1,
-          "participantId": 78
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 41,
-          "participantId": 13
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 59,
-          "participantId": 78
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 13
-        },
-        {
-          "type": "Yellowcards",
-          "value": 1,
-          "participantId": 78
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722063,
-      "home": "Arsenal",
-      "away": "AFC Bournemouth",
-      "homeId": 19,
-      "awayId": 52,
-      "kickoff": "2026-12-13T15:00:00+01:00",
-      "date": "2026-12-13",
-      "time": "15:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Half Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 4,
-          "participantId": 52
-        },
-        {
-          "type": "Corners",
-          "value": 2,
-          "participantId": 19
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 44,
-          "participantId": 52
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 56,
-          "participantId": 19
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19735086,
-      "home": "FSV Mainz 05",
-      "away": "SC Freiburg",
-      "homeId": 794,
-      "awayId": 3543,
-      "kickoff": "2026-12-13T15:30:00+01:00",
-      "date": "2026-12-13",
-      "time": "15:30",
-      "league": "Bundesliga",
-      "leagueId": 82,
-      "status": "1st Half",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 2,
-          "participantId": 3543
-        },
-        {
-          "type": "Corners",
-          "value": 1,
-          "participantId": 794
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 68,
-          "participantId": 3543
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 32,
-          "participantId": 794
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722718,
-      "home": "Hearts",
-      "away": "Motherwell",
-      "homeId": 314,
-      "awayId": 309,
-      "kickoff": "2026-12-13T16:00:00+01:00",
-      "date": "2026-12-13",
-      "time": "16:00",
-      "league": "Premiership",
-      "leagueId": 501,
-      "status": "Not Started",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 0
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Ball Possession %",
-          "value": 50,
-          "participantId": 309
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 50,
-          "participantId": 314
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19735087,
-      "home": "TSG Hoffenheim",
-      "away": "FC Bayern München",
-      "homeId": 2726,
-      "awayId": 503,
-      "kickoff": "2026-12-13T17:30:00+01:00",
-      "date": "2026-12-13",
-      "time": "17:30",
-      "league": "Bundesliga",
-      "leagueId": 82,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722061,
-      "home": "Coventry City",
-      "away": "Aston Villa",
-      "homeId": 117,
-      "awayId": 15,
-      "kickoff": "2026-12-13T17:30:00+01:00",
-      "date": "2026-12-13",
-      "time": "17:30",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19735082,
-      "home": "Werder Bremen",
-      "away": "Bayer 04 Leverkusen",
-      "homeId": 82,
-      "awayId": 3321,
-      "kickoff": "2026-12-13T19:30:00+01:00",
-      "date": "2026-12-13",
-      "time": "19:30",
-      "league": "Bundesliga",
-      "leagueId": 82,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722060,
-      "home": "Crystal Palace",
-      "away": "Manchester United",
-      "homeId": 51,
-      "awayId": 14,
-      "kickoff": "2026-12-13T20:00:00+01:00",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
-      "source": "Sportmonks"
-    },
     {
       "fixtureId": 19722058,
       "home": "Hull City",
@@ -662,21 +258,153 @@
       "scores": [],
       "statistics": [],
       "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722715,
+      "home": "Aberdeen",
+      "away": "Celtic",
+      "homeId": 273,
+      "awayId": 53,
+      "kickoff": "2026-12-20T13:00:00+01:00",
+      "date": "2026-12-20",
+      "time": "13:00",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722044,
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "homeId": 3,
+      "awayId": 51,
+      "kickoff": "2026-12-20T15:00:00+01:00",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722045,
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "homeId": 63,
+      "awayId": 13,
+      "kickoff": "2026-12-20T15:00:00+01:00",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722050,
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "homeId": 78,
+      "awayId": 116,
+      "kickoff": "2026-12-20T15:00:00+01:00",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735077,
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "homeId": 3543,
+      "awayId": 3319,
+      "kickoff": "2026-12-20T15:30:00+01:00",
+      "date": "2026-12-20",
+      "time": "15:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722711,
+      "home": "Rangers",
+      "away": "Hearts",
+      "homeId": 62,
+      "awayId": 314,
+      "kickoff": "2026-12-20T15:30:00+01:00",
+      "date": "2026-12-20",
+      "time": "15:30",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735074,
+      "home": "FC Union Berlin",
+      "away": "TSG Hoffenheim",
+      "homeId": 1079,
+      "awayId": 2726,
+      "kickoff": "2026-12-20T17:30:00+01:00",
+      "date": "2026-12-20",
+      "time": "17:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722052,
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "homeId": 19,
+      "awayId": 14,
+      "kickoff": "2026-12-20T17:30:00+01:00",
+      "date": "2026-12-20",
+      "time": "17:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735073,
+      "home": "Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "homeId": 67,
+      "awayId": 683,
+      "kickoff": "2026-12-20T19:30:00+01:00",
+      "date": "2026-12-20",
+      "time": "19:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
     }
   ],
   "diagnostics": [
-    {
-      "date": "2026-12-13",
-      "count": 9,
-      "parsed": 9,
-      "pages": [
-        {
-          "page": 1,
-          "count": 9
-        }
-      ],
-      "ok": true
-    },
     {
       "date": "2026-12-14",
       "count": 1,
@@ -745,6 +473,18 @@
         {
           "page": 1,
           "count": 14
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-20",
+      "count": 9,
+      "parsed": 9,
+      "pages": [
+        {
+          "page": 1,
+          "count": 9
         }
       ],
       "ok": true
