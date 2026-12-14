@@ -1,24 +1,8 @@
 {
-  "generatedAt": "2026-12-14T06:38:37.377955+01:00",
+  "generatedAt": "2026-12-15T00:27:40.660216+01:00",
   "source": "Sportmonks Football API v3",
   "count": 25,
   "fixtures": [
-    {
-      "fixtureId": 19722058,
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "homeId": 22,
-      "awayId": 6,
-      "kickoff": "2026-12-14T21:00:00+01:00",
-      "date": "2026-12-14",
-      "time": "21:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
-      "source": "Sportmonks"
-    },
     {
       "fixtureId": 19735080,
       "home": "FC Bayern München",
@@ -402,21 +386,25 @@
       "scores": [],
       "statistics": [],
       "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722049,
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "homeId": 18,
+      "awayId": 15,
+      "kickoff": "2026-12-21T21:00:00+01:00",
+      "date": "2026-12-21",
+      "time": "21:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
     }
   ],
   "diagnostics": [
-    {
-      "date": "2026-12-14",
-      "count": 1,
-      "parsed": 1,
-      "pages": [
-        {
-          "page": 1,
-          "count": 1
-        }
-      ],
-      "ok": true
-    },
     {
       "date": "2026-12-15",
       "count": 0,
@@ -485,6 +473,18 @@
         {
           "page": 1,
           "count": 9
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-21",
+      "count": 1,
+      "parsed": 1,
+      "pages": [
+        {
+          "page": 1,
+          "count": 1
         }
       ],
       "ok": true
