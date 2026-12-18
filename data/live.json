@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-18T15:07:48.967660+01:00",
+  "updatedAt": "2026-12-18T19:52:02.890342+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 0,
-  "matches": []
+  "count": 1,
+  "matches": [
+    {
+      "id": 558482,
+      "league": "SA",
+      "leagueName": "Serie A",
+      "home": "Frosinone Calcio",
+      "away": "SS Lazio",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "utcDate": "2026-12-18T17:30:00Z",
+      "updatedAt": "2026-12-18T18:51:32Z"
+    }
+  ]
 }
