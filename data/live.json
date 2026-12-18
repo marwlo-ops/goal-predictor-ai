@@ -1,7 +1,1 @@
-{
-  "updatedAt": "2026-12-18T08:20:08.428410+01:00",
-  "source": "football-data.org",
-  "refreshIntervalMinutes": 10,
-  "count": 0,
-  "matches": []
-}
+{"updatedAt":"2026-12-18T08:20:08.428410+01:00","source":"football-data.org","refreshIntervalMinutes":10,"count":0,"matches":[]}
