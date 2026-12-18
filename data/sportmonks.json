@@ -1,76 +1,8 @@
 {
-  "generatedAt": "2026-12-18T21:29:06.626294+01:00",
+  "generatedAt": "2026-12-19T00:52:55.833265+01:00",
   "source": "Sportmonks Football API v3",
-  "count": 25,
+  "count": 24,
   "fixtures": [
-    {
-      "fixtureId": 19735080,
-      "home": "FC Bayern München",
-      "away": "Werder Bremen",
-      "homeId": 503,
-      "awayId": 82,
-      "kickoff": "2026-12-18T20:30:00+01:00",
-      "date": "2026-12-18",
-      "time": "20:30",
-      "league": "Bundesliga",
-      "leagueId": 82,
-      "status": "Half Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 1,
-          "participantId": 82
-        },
-        {
-          "type": "Corners",
-          "value": 4,
-          "participantId": 503
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 27,
-          "participantId": 82
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 73,
-          "participantId": 503
-        }
-      ],
-      "source": "Sportmonks"
-    },
     {
       "fixtureId": 19722051,
       "home": "Brentford",
@@ -458,18 +390,6 @@
   ],
   "diagnostics": [
     {
-      "date": "2026-12-18",
-      "count": 1,
-      "parsed": 1,
-      "pages": [
-        {
-          "page": 1,
-          "count": 1
-        }
-      ],
-      "ok": true
-    },
-    {
       "date": "2026-12-19",
       "count": 14,
       "parsed": 14,
@@ -531,6 +451,18 @@
     },
     {
       "date": "2026-12-24",
+      "count": 0,
+      "parsed": 0,
+      "pages": [
+        {
+          "page": 1,
+          "count": 0
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-25",
       "count": 0,
       "parsed": 0,
       "pages": [
