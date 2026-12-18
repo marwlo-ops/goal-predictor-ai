@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:43:34.224693+01:00",
+  "generatedAt": "2026-12-18T21:29:06.626294+01:00",
   "source": "Sportmonks Football API v3",
   "count": 25,
   "fixtures": [
@@ -14,9 +14,61 @@
       "time": "20:30",
       "league": "Bundesliga",
       "leagueId": 82,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Half Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 82
+        },
+        {
+          "type": "Corners",
+          "value": 4,
+          "participantId": 503
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 27,
+          "participantId": 82
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 73,
+          "participantId": 503
+        }
+      ],
       "source": "Sportmonks"
     },
     {
