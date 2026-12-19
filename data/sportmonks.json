@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:47:38.433776+01:00",
+  "generatedAt": "2026-12-19T23:58:28.749999+01:00",
   "source": "Sportmonks Football API v3",
   "count": 24,
   "fixtures": [
@@ -354,7 +354,7 @@
         },
         {
           "type": "Redcards",
-          "value": 1,
+          "value": 0,
           "participantId": 2642
         },
         {
@@ -364,7 +364,7 @@
         },
         {
           "type": "Yellowcards",
-          "value": 2,
+          "value": 1,
           "participantId": 2642
         },
         {
