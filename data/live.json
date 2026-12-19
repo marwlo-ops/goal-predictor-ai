@@ -1,53 +1,7 @@
 {
-  "updatedAt": "2026-12-19T21:35:40.825754+01:00",
+  "updatedAt": "2026-12-20T00:29:56.083624+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 3,
-  "matches": [
-    {
-      "id": 558481,
-      "league": "SA",
-      "leagueName": "Serie A",
-      "home": "AS Roma",
-      "away": "Juventus FC",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "utcDate": "2026-12-19T19:45:00Z",
-      "updatedAt": "2026-12-19T20:34:28Z"
-    },
-    {
-      "id": 558799,
-      "league": "DED",
-      "leagueName": "Eredivisie",
-      "home": "FC Utrecht",
-      "away": "SC Heerenveen",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "utcDate": "2026-12-19T20:00:00Z",
-      "updatedAt": "2026-12-19T20:34:28Z"
-    },
-    {
-      "id": 564793,
-      "league": "PD",
-      "leagueName": "Primera Division",
-      "home": "FC Barcelona",
-      "away": "Real Sociedad de Fútbol",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "utcDate": "2026-12-19T20:00:00Z",
-      "updatedAt": "2026-12-19T20:34:28Z"
-    }
-  ]
+  "count": 0,
+  "matches": []
 }
