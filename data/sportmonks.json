@@ -1,1 +1,1282 @@
-{"generatedAt":"2026-12-19T13:26:28.229936+01:00","source":"Sportmonks Football API v3","count":24,"fixtures":[{"fixtureId":19722051,"home":"Brentford","away":"Newcastle United","homeId":236,"awayId":20,"kickoff":"2026-12-19T13:30:00+01:00","date":"2026-12-19","time":"13:30","league":"Premier League","leagueId":8,"status":"Not Started","scores":[{"description":"1ST_HALF","participant":"away","goals":0},{"description":"1ST_HALF","participant":"home","goals":0},{"description":"2ND_HALF","participant":"away","goals":0},{"description":"2ND_HALF","participant":"home","goals":0},{"description":"CURRENT","participant":"away","goals":0},{"description":"CURRENT","participant":"home","goals":0}],"statistics":[{"type":"Ball Possession %","value":50,"participantId":20},{"type":"Ball Possession %","value":50,"participantId":236}],"source":"Sportmonks"},{"fixtureId":19735072,"home":"Elversberg","away":"Hamburger SV","homeId":3588,"awayId":2708,"kickoff":"2026-12-19T15:30:00+01:00","date":"2026-12-19","time":"15:30","league":"Bundesliga","leagueId":82,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19735075,"home":"FSV Mainz 05","away":"FC Köln","homeId":794,"awayId":3320,"kickoff":"2026-12-19T15:30:00+01:00","date":"2026-12-19","time":"15:30","league":"Bundesliga","leagueId":82,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19735076,"home":"FC Augsburg","away":"Paderborn","homeId":90,"awayId":2642,"kickoff":"2026-12-19T15:30:00+01:00","date":"2026-12-19","time":"15:30","league":"Bundesliga","leagueId":82,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19735078,"home":"Bayer 04 Leverkusen","away":"Eintracht Frankfurt","homeId":3321,"awayId":366,"kickoff":"2026-12-19T15:30:00+01:00","date":"2026-12-19","time":"15:30","league":"Bundesliga","leagueId":82,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722046,"home":"Manchester City","away":"Hull City","homeId":9,"awayId":22,"kickoff":"2026-12-19T16:00:00+01:00","date":"2026-12-19","time":"16:00","league":"Premier League","leagueId":8,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722048,"home":"Leeds United","away":"Fulham","homeId":71,"awayId":11,"kickoff":"2026-12-19T16:00:00+01:00","date":"2026-12-19","time":"16:00","league":"Premier League","leagueId":8,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722053,"home":"AFC Bournemouth","away":"Coventry City","homeId":52,"awayId":117,"kickoff":"2026-12-19T16:00:00+01:00","date":"2026-12-19","time":"16:00","league":"Premier League","leagueId":8,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722710,"home":"St. Mirren","away":"Falkirk","homeId":496,"awayId":770,"kickoff":"2026-12-19T16:00:00+01:00","date":"2026-12-19","time":"16:00","league":"Premiership","leagueId":501,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722712,"home":"Motherwell","away":"Dundee","homeId":309,"awayId":284,"kickoff":"2026-12-19T16:00:00+01:00","date":"2026-12-19","time":"16:00","league":"Premiership","leagueId":501,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722713,"home":"Hibernian","away":"St. Johnstone","homeId":66,"awayId":734,"kickoff":"2026-12-19T16:00:00+01:00","date":"2026-12-19","time":"16:00","league":"Premiership","leagueId":501,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722714,"home":"Dundee United","away":"Kilmarnock","homeId":282,"awayId":180,"kickoff":"2026-12-19T16:00:00+01:00","date":"2026-12-19","time":"16:00","league":"Premiership","leagueId":501,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19735079,"home":"RB Leipzig","away":"Borussia Dortmund","homeId":277,"awayId":68,"kickoff":"2026-12-19T18:30:00+01:00","date":"2026-12-19","time":"18:30","league":"Bundesliga","leagueId":82,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722047,"home":"Liverpool","away":"Tottenham Hotspur","homeId":8,"awayId":6,"kickoff":"2026-12-19T18:30:00+01:00","date":"2026-12-19","time":"18:30","league":"Premier League","leagueId":8,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722715,"home":"Aberdeen","away":"Celtic","homeId":273,"awayId":53,"kickoff":"2026-12-20T13:00:00+01:00","date":"2026-12-20","time":"13:00","league":"Premiership","leagueId":501,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722044,"home":"Sunderland","away":"Crystal Palace","homeId":3,"awayId":51,"kickoff":"2026-12-20T15:00:00+01:00","date":"2026-12-20","time":"15:00","league":"Premier League","leagueId":8,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722045,"home":"Nottingham Forest","away":"Everton","homeId":63,"awayId":13,"kickoff":"2026-12-20T15:00:00+01:00","date":"2026-12-20","time":"15:00","league":"Premier League","leagueId":8,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722050,"home":"Brighton & Hove Albion","away":"Ipswich Town","homeId":78,"awayId":116,"kickoff":"2026-12-20T15:00:00+01:00","date":"2026-12-20","time":"15:00","league":"Premier League","leagueId":8,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19735077,"home":"SC Freiburg","away":"VfB Stuttgart","homeId":3543,"awayId":3319,"kickoff":"2026-12-20T15:30:00+01:00","date":"2026-12-20","time":"15:30","league":"Bundesliga","leagueId":82,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722711,"home":"Rangers","away":"Hearts","homeId":62,"awayId":314,"kickoff":"2026-12-20T15:30:00+01:00","date":"2026-12-20","time":"15:30","league":"Premiership","leagueId":501,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19735074,"home":"FC Union Berlin","away":"TSG Hoffenheim","homeId":1079,"awayId":2726,"kickoff":"2026-12-20T17:30:00+01:00","date":"2026-12-20","time":"17:30","league":"Bundesliga","leagueId":82,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722052,"home":"Arsenal","away":"Manchester United","homeId":19,"awayId":14,"kickoff":"2026-12-20T17:30:00+01:00","date":"2026-12-20","time":"17:30","league":"Premier League","leagueId":8,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19735073,"home":"Schalke 04","away":"Borussia Mönchengladbach","homeId":67,"awayId":683,"kickoff":"2026-12-20T19:30:00+01:00","date":"2026-12-20","time":"19:30","league":"Bundesliga","leagueId":82,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"},{"fixtureId":19722049,"home":"Chelsea","away":"Aston Villa","homeId":18,"awayId":15,"kickoff":"2026-12-21T21:00:00+01:00","date":"2026-12-21","time":"21:00","league":"Premier League","leagueId":8,"status":"Not Started","scores":[],"statistics":[],"source":"Sportmonks"}],"diagnostics":[{"date":"2026-12-19","count":14,"parsed":14,"pages":[{"page":1,"count":14}],"ok":true},{"date":"2026-12-20","count":9,"parsed":9,"pages":[{"page":1,"count":9}],"ok":true},{"date":"2026-12-21","count":1,"parsed":1,"pages":[{"page":1,"count":1}],"ok":true},{"date":"2026-12-22","count":0,"parsed":0,"pages":[{"page":1,"count":0}],"ok":true},{"date":"2026-12-23","count":0,"parsed":0,"pages":[{"page":1,"count":0}],"ok":true},{"date":"2026-12-24","count":0,"parsed":0,"pages":[{"page":1,"count":0}],"ok":true},{"date":"2026-12-25","count":0,"parsed":0,"pages":[{"page":1,"count":0}],"ok":true}],"failedDates":[]}
+{
+  "generatedAt": "2026-12-19T16:51:57.561086+01:00",
+  "source": "Sportmonks Football API v3",
+  "count": 24,
+  "fixtures": [
+    {
+      "fixtureId": 19722051,
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "homeId": 236,
+      "awayId": 20,
+      "kickoff": "2026-12-19T13:30:00+01:00",
+      "date": "2026-12-19",
+      "time": "13:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Full Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 4
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 4
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 3
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 8,
+          "participantId": 20
+        },
+        {
+          "type": "Corners",
+          "value": 3,
+          "participantId": 236
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 57,
+          "participantId": 20
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 43,
+          "participantId": 236
+        },
+        {
+          "type": "Redcards",
+          "value": 0,
+          "participantId": 20
+        },
+        {
+          "type": "Redcards",
+          "value": 1,
+          "participantId": 236
+        },
+        {
+          "type": "Yellowcards",
+          "value": 4,
+          "participantId": 20
+        },
+        {
+          "type": "Yellowcards",
+          "value": 0,
+          "participantId": 236
+        }
+      ],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735072,
+      "home": "Elversberg",
+      "away": "Hamburger SV",
+      "homeId": 3588,
+      "awayId": 2708,
+      "kickoff": "2026-12-19T15:30:00+01:00",
+      "date": "2026-12-19",
+      "time": "15:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "2nd Half",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 1
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 4,
+          "participantId": 2708
+        },
+        {
+          "type": "Corners",
+          "value": 5,
+          "participantId": 3588
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 40,
+          "participantId": 2708
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 60,
+          "participantId": 3588
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 2708
+        },
+        {
+          "type": "Yellowcards",
+          "value": 0,
+          "participantId": 3588
+        }
+      ],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735075,
+      "home": "FSV Mainz 05",
+      "away": "FC Köln",
+      "homeId": 794,
+      "awayId": 3320,
+      "kickoff": "2026-12-19T15:30:00+01:00",
+      "date": "2026-12-19",
+      "time": "15:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "2nd Half",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 3,
+          "participantId": 3320
+        },
+        {
+          "type": "Corners",
+          "value": 5,
+          "participantId": 794
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 51,
+          "participantId": 3320
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 49,
+          "participantId": 794
+        },
+        {
+          "type": "Yellowcards",
+          "value": 0,
+          "participantId": 3320
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 794
+        }
+      ],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735076,
+      "home": "FC Augsburg",
+      "away": "Paderborn",
+      "homeId": 90,
+      "awayId": 2642,
+      "kickoff": "2026-12-19T15:30:00+01:00",
+      "date": "2026-12-19",
+      "time": "15:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "2nd Half",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 0,
+          "participantId": 2642
+        },
+        {
+          "type": "Corners",
+          "value": 5,
+          "participantId": 90
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 49,
+          "participantId": 2642
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 51,
+          "participantId": 90
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 2642
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 90
+        }
+      ],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735078,
+      "home": "Bayer 04 Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "homeId": 3321,
+      "awayId": 366,
+      "kickoff": "2026-12-19T15:30:00+01:00",
+      "date": "2026-12-19",
+      "time": "15:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "2nd Half",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 4,
+          "participantId": 366
+        },
+        {
+          "type": "Corners",
+          "value": 5,
+          "participantId": 3321
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 52,
+          "participantId": 366
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 48,
+          "participantId": 3321
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 366
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 3321
+        }
+      ],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722046,
+      "home": "Manchester City",
+      "away": "Hull City",
+      "homeId": 9,
+      "awayId": 22,
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "1st Half",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 3,
+          "participantId": 22
+        },
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 9
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 20,
+          "participantId": 22
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 80,
+          "participantId": 9
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 22
+        },
+        {
+          "type": "Yellowcards",
+          "value": 0,
+          "participantId": 9
+        }
+      ],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722048,
+      "home": "Leeds United",
+      "away": "Fulham",
+      "homeId": 71,
+      "awayId": 11,
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "1st Half",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 11
+        },
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 71
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 51,
+          "participantId": 11
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 49,
+          "participantId": 71
+        },
+        {
+          "type": "Redcards",
+          "value": 0,
+          "participantId": 11
+        },
+        {
+          "type": "Redcards",
+          "value": 0,
+          "participantId": 71
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 11
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 71
+        },
+        {
+          "type": "Yellowred Cards",
+          "value": 1,
+          "participantId": 11
+        },
+        {
+          "type": "Yellowred Cards",
+          "value": 0,
+          "participantId": 71
+        }
+      ],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722053,
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "homeId": 52,
+      "awayId": 117,
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Half Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 0,
+          "participantId": 117
+        },
+        {
+          "type": "Corners",
+          "value": 6,
+          "participantId": 52
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 21,
+          "participantId": 117
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 79,
+          "participantId": 52
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 117
+        },
+        {
+          "type": "Yellowcards",
+          "value": 0,
+          "participantId": 52
+        }
+      ],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722710,
+      "home": "St. Mirren",
+      "away": "Falkirk",
+      "homeId": 496,
+      "awayId": 770,
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Half Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 3,
+          "participantId": 770
+        },
+        {
+          "type": "Corners",
+          "value": 3,
+          "participantId": 496
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 58,
+          "participantId": 770
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 42,
+          "participantId": 496
+        }
+      ],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722712,
+      "home": "Motherwell",
+      "away": "Dundee",
+      "homeId": 309,
+      "awayId": 284,
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Half Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 284
+        },
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 309
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 46,
+          "participantId": 284
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 54,
+          "participantId": 309
+        }
+      ],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722713,
+      "home": "Hibernian",
+      "away": "St. Johnstone",
+      "homeId": 66,
+      "awayId": 734,
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Half Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 734
+        },
+        {
+          "type": "Corners",
+          "value": 3,
+          "participantId": 66
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 59,
+          "participantId": 734
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 41,
+          "participantId": 66
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 734
+        },
+        {
+          "type": "Yellowcards",
+          "value": 0,
+          "participantId": 66
+        }
+      ],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722714,
+      "home": "Dundee United",
+      "away": "Kilmarnock",
+      "homeId": 282,
+      "awayId": 180,
+      "kickoff": "2026-12-19T16:00:00+01:00",
+      "date": "2026-12-19",
+      "time": "16:00",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Half Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 2,
+          "participantId": 180
+        },
+        {
+          "type": "Corners",
+          "value": 3,
+          "participantId": 282
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 33,
+          "participantId": 180
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 67,
+          "participantId": 282
+        },
+        {
+          "type": "Yellowcards",
+          "value": 0,
+          "participantId": 180
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 282
+        }
+      ],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735079,
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "homeId": 277,
+      "awayId": 68,
+      "kickoff": "2026-12-19T18:30:00+01:00",
+      "date": "2026-12-19",
+      "time": "18:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722047,
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "homeId": 8,
+      "awayId": 6,
+      "kickoff": "2026-12-19T18:30:00+01:00",
+      "date": "2026-12-19",
+      "time": "18:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722715,
+      "home": "Aberdeen",
+      "away": "Celtic",
+      "homeId": 273,
+      "awayId": 53,
+      "kickoff": "2026-12-20T13:00:00+01:00",
+      "date": "2026-12-20",
+      "time": "13:00",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722044,
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "homeId": 3,
+      "awayId": 51,
+      "kickoff": "2026-12-20T15:00:00+01:00",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722045,
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "homeId": 63,
+      "awayId": 13,
+      "kickoff": "2026-12-20T15:00:00+01:00",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722050,
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "homeId": 78,
+      "awayId": 116,
+      "kickoff": "2026-12-20T15:00:00+01:00",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735077,
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "homeId": 3543,
+      "awayId": 3319,
+      "kickoff": "2026-12-20T15:30:00+01:00",
+      "date": "2026-12-20",
+      "time": "15:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722711,
+      "home": "Rangers",
+      "away": "Hearts",
+      "homeId": 62,
+      "awayId": 314,
+      "kickoff": "2026-12-20T15:30:00+01:00",
+      "date": "2026-12-20",
+      "time": "15:30",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735074,
+      "home": "FC Union Berlin",
+      "away": "TSG Hoffenheim",
+      "homeId": 1079,
+      "awayId": 2726,
+      "kickoff": "2026-12-20T17:30:00+01:00",
+      "date": "2026-12-20",
+      "time": "17:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722052,
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "homeId": 19,
+      "awayId": 14,
+      "kickoff": "2026-12-20T17:30:00+01:00",
+      "date": "2026-12-20",
+      "time": "17:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735073,
+      "home": "Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "homeId": 67,
+      "awayId": 683,
+      "kickoff": "2026-12-20T19:30:00+01:00",
+      "date": "2026-12-20",
+      "time": "19:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722049,
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "homeId": 18,
+      "awayId": 15,
+      "kickoff": "2026-12-21T21:00:00+01:00",
+      "date": "2026-12-21",
+      "time": "21:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    }
+  ],
+  "diagnostics": [
+    {
+      "date": "2026-12-19",
+      "count": 14,
+      "parsed": 14,
+      "pages": [
+        {
+          "page": 1,
+          "count": 14
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-20",
+      "count": 9,
+      "parsed": 9,
+      "pages": [
+        {
+          "page": 1,
+          "count": 9
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-21",
+      "count": 1,
+      "parsed": 1,
+      "pages": [
+        {
+          "page": 1,
+          "count": 1
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-22",
+      "count": 0,
+      "parsed": 0,
+      "pages": [
+        {
+          "page": 1,
+          "count": 0
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-23",
+      "count": 0,
+      "parsed": 0,
+      "pages": [
+        {
+          "page": 1,
+          "count": 0
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-24",
+      "count": 0,
+      "parsed": 0,
+      "pages": [
+        {
+          "page": 1,
+          "count": 0
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-25",
+      "count": 0,
+      "parsed": 0,
+      "pages": [
+        {
+          "page": 1,
+          "count": 0
+        }
+      ],
+      "ok": true
+    }
+  ],
+  "failedDates": []
+}
