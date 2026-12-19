@@ -1,113 +1,68 @@
 {
-  "updatedAt": "2026-12-19T14:10:27.288130+01:00",
+  "updatedAt": "2026-12-19T18:41:40.642256+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 7,
+  "count": 4,
   "matches": [
     {
-      "id": 562022,
-      "league": "ELC",
-      "leagueName": "Championship",
-      "home": "Birmingham City FC",
-      "away": "West Ham United FC",
+      "id": 558479,
+      "league": "SA",
+      "leagueName": "Serie A",
+      "home": "AC Milan",
+      "away": "Como 1907",
       "status": "IN_PLAY",
       "minute": null,
       "score": {
         "home": 0,
         "away": 0
       },
-      "utcDate": "2026-12-19T12:30:00Z",
-      "updatedAt": "2026-12-19T13:09:34Z"
+      "utcDate": "2026-12-19T17:00:00Z",
+      "updatedAt": "2026-12-19T17:39:32Z"
     },
     {
-      "id": 562024,
-      "league": "ELC",
-      "leagueName": "Championship",
-      "home": "Watford FC",
-      "away": "Bolton Wanderers FC",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "utcDate": "2026-12-19T12:30:00Z",
-      "updatedAt": "2026-12-19T13:10:10Z"
-    },
-    {
-      "id": 562016,
-      "league": "ELC",
-      "leagueName": "Championship",
-      "home": "Millwall FC",
-      "away": "Charlton Athletic FC",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "utcDate": "2026-12-19T12:30:00Z",
-      "updatedAt": "2026-12-19T13:10:19Z"
-    },
-    {
-      "id": 562023,
-      "league": "ELC",
-      "leagueName": "Championship",
-      "home": "Swansea City AFC",
-      "away": "Preston North End FC",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "utcDate": "2026-12-19T12:30:00Z",
-      "updatedAt": "2026-12-19T13:09:25Z"
-    },
-    {
-      "id": 562014,
-      "league": "ELC",
-      "leagueName": "Championship",
-      "home": "Bristol City FC",
-      "away": "Cardiff City FC",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "utcDate": "2026-12-19T12:30:00Z",
-      "updatedAt": "2026-12-19T13:10:07Z"
-    },
-    {
-      "id": 560695,
-      "league": "PL",
-      "leagueName": "Premier League",
-      "home": "Brentford FC",
-      "away": "Newcastle United FC",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "utcDate": "2026-12-19T12:30:00Z",
-      "updatedAt": "2026-12-19T13:09:40Z"
-    },
-    {
-      "id": 564797,
+      "id": 564792,
       "league": "PD",
       "leagueName": "Primera Division",
-      "home": "Sevilla FC",
-      "away": "Real Racing Club de Santander",
+      "home": "CA Osasuna",
+      "away": "Villarreal CF",
       "status": "IN_PLAY",
       "minute": null,
       "score": {
         "home": 0,
         "away": 0
       },
-      "utcDate": "2026-12-19T13:00:00Z",
-      "updatedAt": "2026-12-19T13:10:12Z"
+      "utcDate": "2026-12-19T17:30:00Z",
+      "updatedAt": "2026-12-19T17:40:04Z"
+    },
+    {
+      "id": 565898,
+      "league": "BL1",
+      "leagueName": "Bundesliga",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "utcDate": "2026-12-19T17:30:00Z",
+      "updatedAt": "2026-12-19T17:40:04Z"
+    },
+    {
+      "id": 560700,
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Liverpool FC",
+      "away": "Tottenham Hotspur FC",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "utcDate": "2026-12-19T17:30:00Z",
+      "updatedAt": "2026-12-19T17:40:04Z"
     }
   ]
 }
