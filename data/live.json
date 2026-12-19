@@ -1,68 +1,53 @@
 {
-  "updatedAt": "2026-12-19T18:41:40.642256+01:00",
+  "updatedAt": "2026-12-19T21:35:40.825754+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 4,
+  "count": 3,
   "matches": [
     {
-      "id": 558479,
+      "id": 558481,
       "league": "SA",
       "leagueName": "Serie A",
-      "home": "AC Milan",
-      "away": "Como 1907",
+      "home": "AS Roma",
+      "away": "Juventus FC",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "utcDate": "2026-12-19T19:45:00Z",
+      "updatedAt": "2026-12-19T20:34:28Z"
+    },
+    {
+      "id": 558799,
+      "league": "DED",
+      "leagueName": "Eredivisie",
+      "home": "FC Utrecht",
+      "away": "SC Heerenveen",
       "status": "IN_PLAY",
       "minute": null,
       "score": {
         "home": 0,
         "away": 0
       },
-      "utcDate": "2026-12-19T17:00:00Z",
-      "updatedAt": "2026-12-19T17:39:32Z"
+      "utcDate": "2026-12-19T20:00:00Z",
+      "updatedAt": "2026-12-19T20:34:28Z"
     },
     {
-      "id": 564792,
+      "id": 564793,
       "league": "PD",
       "leagueName": "Primera Division",
-      "home": "CA Osasuna",
-      "away": "Villarreal CF",
+      "home": "FC Barcelona",
+      "away": "Real Sociedad de Fútbol",
       "status": "IN_PLAY",
       "minute": null,
       "score": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
-      "utcDate": "2026-12-19T17:30:00Z",
-      "updatedAt": "2026-12-19T17:40:04Z"
-    },
-    {
-      "id": 565898,
-      "league": "BL1",
-      "leagueName": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "utcDate": "2026-12-19T17:30:00Z",
-      "updatedAt": "2026-12-19T17:40:04Z"
-    },
-    {
-      "id": 560700,
-      "league": "PL",
-      "leagueName": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Tottenham Hotspur FC",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "utcDate": "2026-12-19T17:30:00Z",
-      "updatedAt": "2026-12-19T17:40:04Z"
+      "utcDate": "2026-12-19T20:00:00Z",
+      "updatedAt": "2026-12-19T20:34:28Z"
     }
   ]
 }
