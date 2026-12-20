@@ -1,143 +1,83 @@
 {
-  "updatedAt": "2026-12-20T15:44:27.900816+01:00",
+  "updatedAt": "2026-12-20T19:54:43.584930+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 9,
+  "count": 5,
   "matches": [
     {
-      "id": 564795,
+      "id": 558485,
+      "league": "SA",
+      "leagueName": "Serie A",
+      "home": "Genoa CFC",
+      "away": "Udinese Calcio",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "utcDate": "2026-12-20T17:00:00Z",
+      "updatedAt": "2026-12-20T18:53:40Z"
+    },
+    {
+      "id": 564789,
       "league": "PD",
       "leagueName": "Primera Division",
-      "home": "Rayo Vallecano de Madrid",
-      "away": "Málaga CF",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 3,
-        "away": 1
-      },
-      "utcDate": "2026-12-20T13:00:00Z",
-      "updatedAt": "2026-12-20T14:43:00Z"
-    },
-    {
-      "id": 558792,
-      "league": "DED",
-      "leagueName": "Eredivisie",
-      "home": "SC Cambuur-Leeuwarden",
-      "away": "FC Groningen",
+      "home": "Getafe CF",
+      "away": "Levante UD",
       "status": "IN_PLAY",
       "minute": null,
       "score": {
         "home": 0,
         "away": 0
       },
-      "utcDate": "2026-12-20T13:30:00Z",
-      "updatedAt": "2026-12-20T14:43:00Z"
+      "utcDate": "2026-12-20T17:30:00Z",
+      "updatedAt": "2026-12-20T18:53:40Z"
     },
     {
-      "id": 558797,
-      "league": "DED",
-      "leagueName": "Eredivisie",
-      "home": "Feyenoord Rotterdam",
-      "away": "FC Twente '65",
+      "id": 564790,
+      "league": "PD",
+      "leagueName": "Primera Division",
+      "home": "Deportivo Alavés",
+      "away": "Elche CF",
       "status": "IN_PLAY",
       "minute": null,
       "score": {
         "home": 1,
         "away": 0
       },
-      "utcDate": "2026-12-20T13:30:00Z",
-      "updatedAt": "2026-12-20T14:43:00Z"
+      "utcDate": "2026-12-20T17:30:00Z",
+      "updatedAt": "2026-12-20T18:53:40Z"
     },
     {
-      "id": 558487,
-      "league": "SA",
-      "leagueName": "Serie A",
-      "home": "Torino FC",
-      "away": "Cagliari Calcio",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "utcDate": "2026-12-20T14:00:00Z",
-      "updatedAt": "2026-12-20T14:43:00Z"
-    },
-    {
-      "id": 560693,
-      "league": "PL",
-      "leagueName": "Premier League",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Ipswich Town FC",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "utcDate": "2026-12-20T14:00:00Z",
-      "updatedAt": "2026-12-20T14:43:00Z"
-    },
-    {
-      "id": 560697,
-      "league": "PL",
-      "leagueName": "Premier League",
-      "home": "Sunderland AFC",
-      "away": "Crystal Palace FC",
+      "id": 567386,
+      "league": "PPL",
+      "leagueName": "Primeira Liga",
+      "home": "CF Estrela da Amadora",
+      "away": "CS Marítimo",
       "status": "IN_PLAY",
       "minute": null,
       "score": {
         "home": 0,
         "away": 1
       },
-      "utcDate": "2026-12-20T14:00:00Z",
-      "updatedAt": "2026-12-20T14:43:00Z"
+      "utcDate": "2026-12-20T18:00:00Z",
+      "updatedAt": "2026-12-20T18:53:40Z"
     },
     {
-      "id": 558488,
-      "league": "SA",
-      "leagueName": "Serie A",
-      "home": "Venezia FC",
-      "away": "AC Monza",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "utcDate": "2026-12-20T14:00:00Z",
-      "updatedAt": "2026-12-20T14:43:00Z"
-    },
-    {
-      "id": 560694,
-      "league": "PL",
-      "leagueName": "Premier League",
-      "home": "Nottingham Forest FC",
-      "away": "Everton FC",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "utcDate": "2026-12-20T14:00:00Z",
-      "updatedAt": "2026-12-20T14:43:00Z"
-    },
-    {
-      "id": 565897,
+      "id": 565893,
       "league": "BL1",
       "leagueName": "Bundesliga",
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
+      "home": "FC Schalke 04",
+      "away": "Borussia Mönchengladbach",
       "status": "IN_PLAY",
       "minute": null,
       "score": {
         "home": 0,
         "away": 0
       },
-      "utcDate": "2026-12-20T14:30:00Z",
-      "updatedAt": "2026-12-20T14:43:00Z"
+      "utcDate": "2026-12-20T18:30:00Z",
+      "updatedAt": "2026-12-20T18:53:40Z"
     }
   ]
 }
