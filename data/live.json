@@ -1,7 +1,143 @@
 {
-  "updatedAt": "2026-12-20T09:25:57.642713+01:00",
+  "updatedAt": "2026-12-20T15:44:27.900816+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 0,
-  "matches": []
+  "count": 9,
+  "matches": [
+    {
+      "id": 564795,
+      "league": "PD",
+      "leagueName": "Primera Division",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Málaga CF",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "utcDate": "2026-12-20T13:00:00Z",
+      "updatedAt": "2026-12-20T14:43:00Z"
+    },
+    {
+      "id": 558792,
+      "league": "DED",
+      "leagueName": "Eredivisie",
+      "home": "SC Cambuur-Leeuwarden",
+      "away": "FC Groningen",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "utcDate": "2026-12-20T13:30:00Z",
+      "updatedAt": "2026-12-20T14:43:00Z"
+    },
+    {
+      "id": 558797,
+      "league": "DED",
+      "leagueName": "Eredivisie",
+      "home": "Feyenoord Rotterdam",
+      "away": "FC Twente '65",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "utcDate": "2026-12-20T13:30:00Z",
+      "updatedAt": "2026-12-20T14:43:00Z"
+    },
+    {
+      "id": 558487,
+      "league": "SA",
+      "leagueName": "Serie A",
+      "home": "Torino FC",
+      "away": "Cagliari Calcio",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "utcDate": "2026-12-20T14:00:00Z",
+      "updatedAt": "2026-12-20T14:43:00Z"
+    },
+    {
+      "id": 560693,
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "utcDate": "2026-12-20T14:00:00Z",
+      "updatedAt": "2026-12-20T14:43:00Z"
+    },
+    {
+      "id": 560697,
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Sunderland AFC",
+      "away": "Crystal Palace FC",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "utcDate": "2026-12-20T14:00:00Z",
+      "updatedAt": "2026-12-20T14:43:00Z"
+    },
+    {
+      "id": 558488,
+      "league": "SA",
+      "leagueName": "Serie A",
+      "home": "Venezia FC",
+      "away": "AC Monza",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "utcDate": "2026-12-20T14:00:00Z",
+      "updatedAt": "2026-12-20T14:43:00Z"
+    },
+    {
+      "id": 560694,
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Nottingham Forest FC",
+      "away": "Everton FC",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "utcDate": "2026-12-20T14:00:00Z",
+      "updatedAt": "2026-12-20T14:43:00Z"
+    },
+    {
+      "id": 565897,
+      "league": "BL1",
+      "leagueName": "Bundesliga",
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "utcDate": "2026-12-20T14:30:00Z",
+      "updatedAt": "2026-12-20T14:43:00Z"
+    }
+  ]
 }
