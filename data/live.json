@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-20T23:09:42.871543+01:00",
+  "updatedAt": "2026-12-21T02:16:44.504446+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 1,
-  "matches": [
-    {
-      "id": 567389,
-      "league": "PPL",
-      "leagueName": "Primeira Liga",
-      "home": "CD Santa Clara",
-      "away": "Vitória SC",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "utcDate": "2026-12-20T20:30:00Z",
-      "updatedAt": "2026-12-20T22:08:52Z"
-    }
-  ]
+  "count": 0,
+  "matches": []
 }
