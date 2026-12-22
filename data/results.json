@@ -1,10 +1,54 @@
 {
-  "updatedAt": "2026-12-21T14:22:51.582840+01:00",
-  "dateFrom": "2026-12-14",
-  "dateTo": "2026-12-21",
+  "updatedAt": "2026-12-22T13:52:58.803790+01:00",
+  "dateFrom": "2026-12-15",
+  "dateTo": "2026-12-22",
   "source": "football-data.org",
-  "count": 794,
+  "count": 798,
   "matches": [
+    {
+      "id": 567387,
+      "date": "2026-12-21T20:45:00Z",
+      "league": "PPL",
+      "leagueName": "Primeira Liga",
+      "home": "FC Famalicão",
+      "away": "FC Porto",
+      "homeGoals": 3,
+      "awayGoals": 4,
+      "status": "FINISHED"
+    },
+    {
+      "id": 564788,
+      "date": "2026-12-21T20:00:00Z",
+      "league": "PD",
+      "leagueName": "Primera Division",
+      "home": "Athletic Club",
+      "away": "Real Betis Balompié",
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "status": "FINISHED"
+    },
+    {
+      "id": 560701,
+      "date": "2026-12-21T20:00:00Z",
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "status": "FINISHED"
+    },
+    {
+      "id": 567383,
+      "date": "2026-12-21T18:45:00Z",
+      "league": "PPL",
+      "leagueName": "Primeira Liga",
+      "home": "Rio Ave FC",
+      "away": "Sport Lisboa e Benfica",
+      "homeGoals": 2,
+      "awayGoals": 5,
+      "status": "FINISHED"
+    },
     {
       "id": 567389,
       "date": "2026-12-20T20:30:00Z",
