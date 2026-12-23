@@ -1,10 +1,32 @@
 {
-  "updatedAt": "2026-12-22T13:52:58.803790+01:00",
-  "dateFrom": "2026-12-15",
-  "dateTo": "2026-12-22",
+  "updatedAt": "2026-12-23T13:32:59.523156+01:00",
+  "dateFrom": "2026-12-16",
+  "dateTo": "2026-12-23",
   "source": "football-data.org",
-  "count": 798,
+  "count": 800,
   "matches": [
+    {
+      "id": 567385,
+      "date": "2026-12-22T20:45:00Z",
+      "league": "PPL",
+      "leagueName": "Primeira Liga",
+      "home": "Sporting Clube de Portugal",
+      "away": "GD Estoril Praia",
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "status": "FINISHED"
+    },
+    {
+      "id": 567384,
+      "date": "2026-12-22T18:45:00Z",
+      "league": "PPL",
+      "leagueName": "Primeira Liga",
+      "home": "Sporting Clube de Braga",
+      "away": "Académico de Viseu FC",
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "status": "FINISHED"
+    },
     {
       "id": 567387,
       "date": "2026-12-21T20:45:00Z",
