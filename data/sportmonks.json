@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T21:49:24.801397+01:00",
+  "generatedAt": "2026-12-23T02:18:22.930868+01:00",
   "source": "Sportmonks Football API v3",
-  "count": 16,
+  "count": 19,
   "fixtures": [
     {
       "fixtureId": 19722043,
@@ -258,21 +258,57 @@
       "scores": [],
       "statistics": [],
       "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722024,
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "homeId": 6,
+      "awayId": 78,
+      "kickoff": "2026-12-29T20:30:00+01:00",
+      "date": "2026-12-29",
+      "time": "20:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722028,
+      "home": "Hull City",
+      "away": "Leeds United",
+      "homeId": 22,
+      "awayId": 71,
+      "kickoff": "2026-12-29T20:30:00+01:00",
+      "date": "2026-12-29",
+      "time": "20:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722030,
+      "home": "Everton",
+      "away": "Manchester City",
+      "homeId": 13,
+      "awayId": 9,
+      "kickoff": "2026-12-29T21:15:00+01:00",
+      "date": "2026-12-29",
+      "time": "21:15",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
     }
   ],
   "diagnostics": [
-    {
-      "date": "2026-12-22",
-      "count": 0,
-      "parsed": 0,
-      "pages": [
-        {
-          "page": 1,
-          "count": 0
-        }
-      ],
-      "ok": true
-    },
     {
       "date": "2026-12-23",
       "count": 0,
@@ -341,6 +377,18 @@
         {
           "page": 1,
           "count": 0
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-29",
+      "count": 3,
+      "parsed": 3,
+      "pages": [
+        {
+          "page": 1,
+          "count": 3
         }
       ],
       "ok": true
