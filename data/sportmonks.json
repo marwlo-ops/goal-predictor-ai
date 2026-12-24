@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T22:17:22.915331+01:00",
+  "generatedAt": "2026-12-24T02:53:05.974668+01:00",
   "source": "Sportmonks Football API v3",
-  "count": 19,
+  "count": 32,
   "fixtures": [
     {
       "fixtureId": 19722043,
@@ -306,21 +306,217 @@
       "scores": [],
       "statistics": [],
       "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722025,
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "homeId": 20,
+      "awayId": 63,
+      "kickoff": "2026-12-30T20:30:00+01:00",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722026,
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "homeId": 14,
+      "awayId": 3,
+      "kickoff": "2026-12-30T20:30:00+01:00",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722029,
+      "home": "Fulham",
+      "away": "Arsenal",
+      "homeId": 11,
+      "awayId": 19,
+      "kickoff": "2026-12-30T20:30:00+01:00",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722031,
+      "home": "Crystal Palace",
+      "away": "AFC Bournemouth",
+      "homeId": 51,
+      "awayId": 52,
+      "kickoff": "2026-12-30T20:30:00+01:00",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722032,
+      "home": "Coventry City",
+      "away": "Brentford",
+      "homeId": 117,
+      "awayId": 236,
+      "kickoff": "2026-12-30T20:30:00+01:00",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722698,
+      "home": "St. Johnstone",
+      "away": "Hearts",
+      "homeId": 734,
+      "awayId": 314,
+      "kickoff": "2026-12-30T20:45:00+01:00",
+      "date": "2026-12-30",
+      "time": "20:45",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722699,
+      "home": "Rangers",
+      "away": "Dundee",
+      "homeId": 62,
+      "awayId": 284,
+      "kickoff": "2026-12-30T20:45:00+01:00",
+      "date": "2026-12-30",
+      "time": "20:45",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722700,
+      "home": "Kilmarnock",
+      "away": "Falkirk",
+      "homeId": 180,
+      "awayId": 770,
+      "kickoff": "2026-12-30T20:45:00+01:00",
+      "date": "2026-12-30",
+      "time": "20:45",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722701,
+      "home": "Hibernian",
+      "away": "St. Mirren",
+      "homeId": 66,
+      "awayId": 496,
+      "kickoff": "2026-12-30T20:45:00+01:00",
+      "date": "2026-12-30",
+      "time": "20:45",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722702,
+      "home": "Dundee United",
+      "away": "Celtic",
+      "homeId": 282,
+      "awayId": 53,
+      "kickoff": "2026-12-30T20:45:00+01:00",
+      "date": "2026-12-30",
+      "time": "20:45",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722703,
+      "home": "Aberdeen",
+      "away": "Motherwell",
+      "homeId": 273,
+      "awayId": 309,
+      "kickoff": "2026-12-30T20:45:00+01:00",
+      "date": "2026-12-30",
+      "time": "20:45",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722027,
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "homeId": 116,
+      "awayId": 18,
+      "kickoff": "2026-12-30T21:15:00+01:00",
+      "date": "2026-12-30",
+      "time": "21:15",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722033,
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "homeId": 15,
+      "awayId": 8,
+      "kickoff": "2026-12-30T21:15:00+01:00",
+      "date": "2026-12-30",
+      "time": "21:15",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
     }
   ],
   "diagnostics": [
-    {
-      "date": "2026-12-23",
-      "count": 0,
-      "parsed": 0,
-      "pages": [
-        {
-          "page": 1,
-          "count": 0
-        }
-      ],
-      "ok": true
-    },
     {
       "date": "2026-12-24",
       "count": 0,
@@ -389,6 +585,18 @@
         {
           "page": 1,
           "count": 3
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2026-12-30",
+      "count": 13,
+      "parsed": 13,
+      "pages": [
+        {
+          "page": 1,
+          "count": 13
         }
       ],
       "ok": true
