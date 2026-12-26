@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T22:35:27.913330+01:00",
+  "generatedAt": "2026-12-26T02:44:24.344020+01:00",
   "source": "Sportmonks Football API v3",
-  "count": 32,
+  "count": 33,
   "fixtures": [
     {
       "fixtureId": 19722043,
@@ -514,21 +514,25 @@
       "scores": [],
       "statistics": [],
       "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722018,
+      "home": "Leeds United",
+      "away": "Everton",
+      "homeId": 71,
+      "awayId": 13,
+      "kickoff": "2027-01-01T21:00:00+01:00",
+      "date": "2027-01-01",
+      "time": "21:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
     }
   ],
   "diagnostics": [
-    {
-      "date": "2026-12-25",
-      "count": 0,
-      "parsed": 0,
-      "pages": [
-        {
-          "page": 1,
-          "count": 0
-        }
-      ],
-      "ok": true
-    },
     {
       "date": "2026-12-26",
       "count": 12,
@@ -597,6 +601,18 @@
         {
           "page": 1,
           "count": 0
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2027-01-01",
+      "count": 1,
+      "parsed": 1,
+      "pages": [
+        {
+          "page": 1,
+          "count": 1
         }
       ],
       "ok": true
