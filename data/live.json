@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-27T21:03:16.944089+01:00",
+  "updatedAt": "2026-12-28T00:45:46.660536+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 1,
-  "matches": [
-    {
-      "id": 560704,
-      "league": "PL",
-      "leagueName": "Premier League",
-      "home": "Crystal Palace FC",
-      "away": "Arsenal FC",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "utcDate": "2026-12-27T19:00:00Z",
-      "updatedAt": "2026-12-27T19:51:48Z"
-    }
-  ]
+  "count": 0,
+  "matches": []
 }
