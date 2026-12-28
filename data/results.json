@@ -1,10 +1,54 @@
 {
-  "updatedAt": "2026-12-27T12:56:50.599484+01:00",
-  "dateFrom": "2026-12-20",
-  "dateTo": "2026-12-27",
+  "updatedAt": "2026-12-28T15:41:30.440172+01:00",
+  "dateFrom": "2026-12-21",
+  "dateTo": "2026-12-28",
   "source": "football-data.org",
-  "count": 819,
+  "count": 823,
   "matches": [
+    {
+      "id": 560704,
+      "date": "2026-12-27T19:00:00Z",
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Crystal Palace FC",
+      "away": "Arsenal FC",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "status": "FINISHED"
+    },
+    {
+      "id": 560703,
+      "date": "2026-12-27T16:30:00Z",
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "status": "FINISHED"
+    },
+    {
+      "id": 567395,
+      "date": "2026-12-27T15:30:00Z",
+      "league": "PPL",
+      "leagueName": "Primeira Liga",
+      "home": "CD Santa Clara",
+      "away": "CF Estrela da Amadora",
+      "homeGoals": 4,
+      "awayGoals": 0,
+      "status": "FINISHED"
+    },
+    {
+      "id": 560706,
+      "date": "2026-12-27T14:00:00Z",
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Coventry City FC",
+      "away": "Chelsea FC",
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "status": "FINISHED"
+    },
     {
       "id": 560707,
       "date": "2026-12-26T20:00:00Z",
