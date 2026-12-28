@@ -1,360 +1,8 @@
 {
-  "generatedAt": "2026-12-27T22:25:17.960742+01:00",
+  "generatedAt": "2026-12-28T02:40:56.544853+01:00",
   "source": "Sportmonks Football API v3",
   "count": 32,
   "fixtures": [
-    {
-      "fixtureId": 19722706,
-      "home": "Hearts",
-      "away": "Hibernian",
-      "homeId": 314,
-      "awayId": 66,
-      "kickoff": "2026-12-27T13:00:00+01:00",
-      "date": "2026-12-27",
-      "time": "13:00",
-      "league": "Premiership",
-      "leagueId": 501,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 6,
-          "participantId": 66
-        },
-        {
-          "type": "Corners",
-          "value": 5,
-          "participantId": 314
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 49,
-          "participantId": 66
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 51,
-          "participantId": 314
-        },
-        {
-          "type": "Yellowcards",
-          "value": 4,
-          "participantId": 66
-        },
-        {
-          "type": "Yellowcards",
-          "value": 4,
-          "participantId": 314
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722042,
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "homeId": 117,
-      "awayId": 18,
-      "kickoff": "2026-12-27T15:00:00+01:00",
-      "date": "2026-12-27",
-      "time": "15:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 3
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 3
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 1,
-          "participantId": 18
-        },
-        {
-          "type": "Corners",
-          "value": 5,
-          "participantId": 117
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 72,
-          "participantId": 18
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 28,
-          "participantId": 117
-        },
-        {
-          "type": "Yellowcards",
-          "value": 3,
-          "participantId": 18
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 117
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722036,
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "homeId": 14,
-      "awayId": 63,
-      "kickoff": "2026-12-27T17:30:00+01:00",
-      "date": "2026-12-27",
-      "time": "17:30",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 2
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 0
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 2,
-          "participantId": 63
-        },
-        {
-          "type": "Corners",
-          "value": 7,
-          "participantId": 14
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 45,
-          "participantId": 63
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 55,
-          "participantId": 14
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 63
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 14
-        }
-      ],
-      "source": "Sportmonks"
-    },
-    {
-      "fixtureId": 19722041,
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "homeId": 51,
-      "awayId": 19,
-      "kickoff": "2026-12-27T20:00:00+01:00",
-      "date": "2026-12-27",
-      "time": "20:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Full Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "away",
-          "goals": 1
-        },
-        {
-          "description": "2ND_HALF_ONLY",
-          "participant": "home",
-          "goals": 1
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 9,
-          "participantId": 19
-        },
-        {
-          "type": "Corners",
-          "value": 1,
-          "participantId": 51
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 66,
-          "participantId": 19
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 34,
-          "participantId": 51
-        },
-        {
-          "type": "Yellowcards",
-          "value": 3,
-          "participantId": 19
-        },
-        {
-          "type": "Yellowcards",
-          "value": 2,
-          "participantId": 51
-        }
-      ],
-      "source": "Sportmonks"
-    },
     {
       "fixtureId": 19722024,
       "home": "Tottenham Hotspur",
@@ -802,21 +450,73 @@
       "scores": [],
       "statistics": [],
       "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722693,
+      "home": "Rangers",
+      "away": "Celtic",
+      "homeId": 62,
+      "awayId": 53,
+      "kickoff": "2027-01-03T13:00:00+01:00",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722019,
+      "home": "Chelsea",
+      "away": "Newcastle United",
+      "homeId": 18,
+      "awayId": 20,
+      "kickoff": "2027-01-03T15:00:00+01:00",
+      "date": "2027-01-03",
+      "time": "15:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722692,
+      "home": "St. Mirren",
+      "away": "Aberdeen",
+      "homeId": 496,
+      "awayId": 273,
+      "kickoff": "2027-01-03T15:30:00+01:00",
+      "date": "2027-01-03",
+      "time": "15:30",
+      "league": "Premiership",
+      "leagueId": 501,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722016,
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "homeId": 9,
+      "awayId": 6,
+      "kickoff": "2027-01-03T17:30:00+01:00",
+      "date": "2027-01-03",
+      "time": "17:30",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
     }
   ],
   "diagnostics": [
-    {
-      "date": "2026-12-27",
-      "count": 4,
-      "parsed": 4,
-      "pages": [
-        {
-          "page": 1,
-          "count": 4
-        }
-      ],
-      "ok": true
-    },
     {
       "date": "2026-12-28",
       "count": 0,
@@ -885,6 +585,18 @@
         {
           "page": 1,
           "count": 11
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2027-01-03",
+      "count": 4,
+      "parsed": 4,
+      "pages": [
+        {
+          "page": 1,
+          "count": 4
         }
       ],
       "ok": true
