@@ -1,23 +1,7 @@
 {
-  "updatedAt": "2026-12-28T23:42:14.835821+01:00",
+  "updatedAt": "2026-12-29T05:26:25.905575+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 1,
-  "matches": [
-    {
-      "id": 567394,
-      "league": "PPL",
-      "leagueName": "Primeira Liga",
-      "home": "FC Porto",
-      "away": "CD Nacional",
-      "status": "IN_PLAY",
-      "minute": null,
-      "score": {
-        "home": 3,
-        "away": 1
-      },
-      "utcDate": "2026-12-28T20:45:00Z",
-      "updatedAt": "2026-12-28T22:41:56Z"
-    }
-  ]
+  "count": 0,
+  "matches": []
 }
