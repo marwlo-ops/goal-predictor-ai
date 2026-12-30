@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:32:59.769182+01:00",
+  "generatedAt": "2026-12-30T22:39:36.280055+01:00",
   "source": "Sportmonks Football API v3",
   "count": 34,
   "fixtures": [
@@ -14,9 +14,91 @@
       "time": "20:30",
       "league": "Premier League",
       "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Full Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 2
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 2
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 9,
+          "participantId": 63
+        },
+        {
+          "type": "Corners",
+          "value": 10,
+          "participantId": 20
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 50,
+          "participantId": 63
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 50,
+          "participantId": 20
+        },
+        {
+          "type": "Redcards",
+          "value": 0,
+          "participantId": 63
+        },
+        {
+          "type": "Redcards",
+          "value": 1,
+          "participantId": 20
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 63
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 20
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -30,9 +112,81 @@
       "time": "20:30",
       "league": "Premier League",
       "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Full Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 1
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 5,
+          "participantId": 3
+        },
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 14
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 41,
+          "participantId": 3
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 59,
+          "participantId": 14
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 3
+        },
+        {
+          "type": "Yellowcards",
+          "value": 5,
+          "participantId": 14
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -46,9 +200,81 @@
       "time": "20:30",
       "league": "Premier League",
       "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Full Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 2
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 5,
+          "participantId": 19
+        },
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 11
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 55,
+          "participantId": 19
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 45,
+          "participantId": 11
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 19
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 11
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -62,9 +288,81 @@
       "time": "20:30",
       "league": "Premier League",
       "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Full Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 2
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 2
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 7,
+          "participantId": 52
+        },
+        {
+          "type": "Corners",
+          "value": 3,
+          "participantId": 51
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 56,
+          "participantId": 52
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 44,
+          "participantId": 51
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 52
+        },
+        {
+          "type": "Yellowcards",
+          "value": 4,
+          "participantId": 51
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -78,9 +376,101 @@
       "time": "20:30",
       "league": "Premier League",
       "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Full Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 3
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 3
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 1
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 9,
+          "participantId": 236
+        },
+        {
+          "type": "Corners",
+          "value": 2,
+          "participantId": 117
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 71,
+          "participantId": 236
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 29,
+          "participantId": 117
+        },
+        {
+          "type": "Redcards",
+          "value": 0,
+          "participantId": 236
+        },
+        {
+          "type": "Redcards",
+          "value": 0,
+          "participantId": 117
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 236
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 117
+        },
+        {
+          "type": "Yellowred Cards",
+          "value": 0,
+          "participantId": 236
+        },
+        {
+          "type": "Yellowred Cards",
+          "value": 1,
+          "participantId": 117
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -94,9 +484,81 @@
       "time": "20:45",
       "league": "Premiership",
       "leagueId": 501,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "2nd Half",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 7,
+          "participantId": 314
+        },
+        {
+          "type": "Corners",
+          "value": 2,
+          "participantId": 734
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 55,
+          "participantId": 314
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 45,
+          "participantId": 734
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 314
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 734
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -110,9 +572,91 @@
       "time": "20:45",
       "league": "Premiership",
       "leagueId": 501,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Full Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 3
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 3
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 284
+        },
+        {
+          "type": "Corners",
+          "value": 13,
+          "participantId": 62
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 21,
+          "participantId": 284
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 79,
+          "participantId": 62
+        },
+        {
+          "type": "Redcards",
+          "value": 1,
+          "participantId": 284
+        },
+        {
+          "type": "Redcards",
+          "value": 0,
+          "participantId": 62
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 284
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 62
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -126,9 +670,81 @@
       "time": "20:45",
       "league": "Premiership",
       "leagueId": 501,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Full Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 1
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 4,
+          "participantId": 770
+        },
+        {
+          "type": "Corners",
+          "value": 4,
+          "participantId": 180
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 54,
+          "participantId": 770
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 46,
+          "participantId": 180
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 770
+        },
+        {
+          "type": "Yellowcards",
+          "value": 4,
+          "participantId": 180
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -142,9 +758,81 @@
       "time": "20:45",
       "league": "Premiership",
       "leagueId": 501,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Full Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 9,
+          "participantId": 496
+        },
+        {
+          "type": "Corners",
+          "value": 3,
+          "participantId": 66
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 47,
+          "participantId": 496
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 53,
+          "participantId": 66
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 496
+        },
+        {
+          "type": "Yellowcards",
+          "value": 0,
+          "participantId": 66
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -158,9 +846,81 @@
       "time": "20:45",
       "league": "Premiership",
       "leagueId": 501,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Full Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 2
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 7,
+          "participantId": 53
+        },
+        {
+          "type": "Corners",
+          "value": 5,
+          "participantId": 282
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 48,
+          "participantId": 53
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 52,
+          "participantId": 282
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 53
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 282
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -174,9 +934,91 @@
       "time": "20:45",
       "league": "Premiership",
       "leagueId": 501,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Full Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 4,
+          "participantId": 309
+        },
+        {
+          "type": "Corners",
+          "value": 7,
+          "participantId": 273
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 31,
+          "participantId": 309
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 69,
+          "participantId": 273
+        },
+        {
+          "type": "Redcards",
+          "value": 1,
+          "participantId": 309
+        },
+        {
+          "type": "Redcards",
+          "value": 0,
+          "participantId": 273
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 309
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 273
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -190,9 +1032,81 @@
       "time": "21:15",
       "league": "Premier League",
       "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "2nd Half",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 2
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 7,
+          "participantId": 18
+        },
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 116
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 71,
+          "participantId": 18
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 29,
+          "participantId": 116
+        },
+        {
+          "type": "Yellowcards",
+          "value": 2,
+          "participantId": 18
+        },
+        {
+          "type": "Yellowcards",
+          "value": 0,
+          "participantId": 116
+        }
+      ],
       "source": "Sportmonks"
     },
     {
@@ -206,9 +1120,91 @@
       "time": "21:15",
       "league": "Premier League",
       "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "2nd Half",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 1
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 2
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF_ONLY",
+          "participant": "home",
+          "goals": 0
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 3,
+          "participantId": 8
+        },
+        {
+          "type": "Corners",
+          "value": 7,
+          "participantId": 15
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 55,
+          "participantId": 8
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 45,
+          "participantId": 15
+        },
+        {
+          "type": "Redcards",
+          "value": 0,
+          "participantId": 8
+        },
+        {
+          "type": "Redcards",
+          "value": 1,
+          "participantId": 15
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 8
+        },
+        {
+          "type": "Yellowcards",
+          "value": 1,
+          "participantId": 15
+        }
+      ],
       "source": "Sportmonks"
     },
     {
