@@ -1,10 +1,98 @@
 {
-  "updatedAt": "2026-12-30T14:00:22.076829+01:00",
-  "dateFrom": "2026-12-23",
-  "dateTo": "2026-12-30",
+  "updatedAt": "2026-12-31T14:20:40.154495+01:00",
+  "dateFrom": "2026-12-24",
+  "dateTo": "2026-12-31",
   "source": "football-data.org",
-  "count": 843,
+  "count": 851,
   "matches": [
+    {
+      "id": 567400,
+      "date": "2026-12-30T20:15:00Z",
+      "league": "PPL",
+      "leagueName": "Primeira Liga",
+      "home": "GD Estoril Praia",
+      "away": "FC Alverca",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "status": "FINISHED"
+    },
+    {
+      "id": 560718,
+      "date": "2026-12-30T20:15:00Z",
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Ipswich Town FC",
+      "away": "Chelsea FC",
+      "homeGoals": 0,
+      "awayGoals": 4,
+      "status": "FINISHED"
+    },
+    {
+      "id": 560714,
+      "date": "2026-12-30T20:15:00Z",
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Aston Villa FC",
+      "away": "Liverpool FC",
+      "homeGoals": 2,
+      "awayGoals": 5,
+      "status": "FINISHED"
+    },
+    {
+      "id": 560713,
+      "date": "2026-12-30T19:30:00Z",
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Coventry City FC",
+      "away": "Brentford FC",
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "status": "FINISHED"
+    },
+    {
+      "id": 560715,
+      "date": "2026-12-30T19:30:00Z",
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Newcastle United FC",
+      "away": "Nottingham Forest FC",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "status": "FINISHED"
+    },
+    {
+      "id": 560721,
+      "date": "2026-12-30T19:30:00Z",
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "status": "FINISHED"
+    },
+    {
+      "id": 560717,
+      "date": "2026-12-30T19:30:00Z",
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Manchester United FC",
+      "away": "Sunderland AFC",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "status": "FINISHED"
+    },
+    {
+      "id": 560712,
+      "date": "2026-12-30T19:30:00Z",
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "status": "FINISHED"
+    },
     {
       "id": 567397,
       "date": "2026-12-29T20:45:00Z",
