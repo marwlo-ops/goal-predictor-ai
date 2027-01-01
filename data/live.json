@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:42:09.802865+01:00",
+  "updatedAt": "2027-01-01T21:33:41.404616+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
   "count": 1,
@@ -13,11 +13,11 @@
       "status": "IN_PLAY",
       "minute": null,
       "score": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "utcDate": "2027-01-01T12:30:00Z",
-      "updatedAt": "2027-01-01T12:42:08Z"
+      "updatedAt": "2027-01-01T13:19:08Z"
     }
   ]
 }
