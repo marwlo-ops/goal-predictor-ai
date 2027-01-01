@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T23:50:48.910196+01:00",
+  "generatedAt": "2027-01-01T04:45:42.655628+01:00",
   "source": "Sportmonks Football API v3",
-  "count": 25,
+  "count": 26,
   "fixtures": [
     {
       "fixtureId": 19722018,
@@ -402,21 +402,25 @@
       "scores": [],
       "statistics": [],
       "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19722006,
+      "home": "Manchester United",
+      "away": "Newcastle United",
+      "homeId": 14,
+      "awayId": 20,
+      "kickoff": "2027-01-07T21:00:00+01:00",
+      "date": "2027-01-07",
+      "time": "21:00",
+      "league": "Premier League",
+      "leagueId": 8,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
     }
   ],
   "diagnostics": [
-    {
-      "date": "2026-12-31",
-      "count": 0,
-      "parsed": 0,
-      "pages": [
-        {
-          "page": 1,
-          "count": 0
-        }
-      ],
-      "ok": true
-    },
     {
       "date": "2027-01-01",
       "count": 1,
@@ -485,6 +489,18 @@
         {
           "page": 1,
           "count": 4
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2027-01-07",
+      "count": 1,
+      "parsed": 1,
+      "pages": [
+        {
+          "page": 1,
+          "count": 1
         }
       ],
       "ok": true
