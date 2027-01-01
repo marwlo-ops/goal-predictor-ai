@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:42:12.206908+01:00",
+  "generatedAt": "2027-01-01T21:50:05.281963+01:00",
   "source": "Sportmonks Football API v3",
   "count": 26,
   "fixtures": [
@@ -14,9 +14,61 @@
       "time": "21:00",
       "league": "Premier League",
       "leagueId": 8,
-      "status": "Not Started",
-      "scores": [],
-      "statistics": [],
+      "status": "Half Time",
+      "scores": [
+        {
+          "description": "1ST_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "1ST_HALF",
+          "participant": "home",
+          "goals": 3
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "2ND_HALF",
+          "participant": "home",
+          "goals": 3
+        },
+        {
+          "description": "CURRENT",
+          "participant": "away",
+          "goals": 0
+        },
+        {
+          "description": "CURRENT",
+          "participant": "home",
+          "goals": 3
+        }
+      ],
+      "statistics": [
+        {
+          "type": "Corners",
+          "value": 1,
+          "participantId": 13
+        },
+        {
+          "type": "Corners",
+          "value": 5,
+          "participantId": 71
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 46,
+          "participantId": 13
+        },
+        {
+          "type": "Ball Possession %",
+          "value": 54,
+          "participantId": 71
+        }
+      ],
       "source": "Sportmonks"
     },
     {
