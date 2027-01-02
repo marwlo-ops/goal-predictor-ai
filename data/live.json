@@ -1,7 +1,128 @@
 {
-  "updatedAt": "2027-01-02T09:30:08.930979+01:00",
+  "updatedAt": "2027-01-02T16:44:41.763129+01:00",
   "source": "football-data.org",
   "refreshIntervalMinutes": 10,
-  "count": 0,
-  "matches": []
+  "count": 8,
+  "matches": [
+    {
+      "id": 558474,
+      "league": "SA",
+      "leagueName": "Serie A",
+      "home": "Torino FC",
+      "away": "Venezia FC",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "utcDate": "2027-01-02T14:00:00Z",
+      "updatedAt": "2027-01-02T15:43:44Z"
+    },
+    {
+      "id": 558478,
+      "league": "SA",
+      "leagueName": "Serie A",
+      "home": "ACF Fiorentina",
+      "away": "SS Lazio",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 5,
+        "away": 1
+      },
+      "utcDate": "2027-01-02T14:00:00Z",
+      "updatedAt": "2027-01-02T15:43:44Z"
+    },
+    {
+      "id": 560725,
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Arsenal FC",
+      "away": "Ipswich Town FC",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "utcDate": "2027-01-02T15:00:00Z",
+      "updatedAt": "2027-01-02T15:44:16Z"
+    },
+    {
+      "id": 560727,
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Liverpool FC",
+      "away": "Coventry City FC",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "utcDate": "2027-01-02T15:00:00Z",
+      "updatedAt": "2027-01-02T15:44:16Z"
+    },
+    {
+      "id": 560723,
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Brentford FC",
+      "away": "Crystal Palace FC",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "utcDate": "2027-01-02T15:00:00Z",
+      "updatedAt": "2027-01-02T15:44:16Z"
+    },
+    {
+      "id": 560726,
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Sunderland AFC",
+      "away": "Hull City AFC",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "utcDate": "2027-01-02T15:00:00Z",
+      "updatedAt": "2027-01-02T15:44:16Z"
+    },
+    {
+      "id": 560729,
+      "league": "PL",
+      "leagueName": "Premier League",
+      "home": "Nottingham Forest FC",
+      "away": "Fulham FC",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "utcDate": "2027-01-02T15:00:00Z",
+      "updatedAt": "2027-01-02T15:43:44Z"
+    },
+    {
+      "id": 564800,
+      "league": "PD",
+      "leagueName": "Primera Division",
+      "home": "Levante UD",
+      "away": "Valencia CF",
+      "status": "IN_PLAY",
+      "minute": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "utcDate": "2027-01-02T15:15:00Z",
+      "updatedAt": "2027-01-02T15:44:16Z"
+    }
+  ]
 }
