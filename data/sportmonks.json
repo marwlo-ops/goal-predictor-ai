@@ -1,76 +1,8 @@
 {
-  "generatedAt": "2027-01-01T21:50:05.281963+01:00",
+  "generatedAt": "2027-01-02T02:57:16.491316+01:00",
   "source": "Sportmonks Football API v3",
   "count": 26,
   "fixtures": [
-    {
-      "fixtureId": 19722018,
-      "home": "Leeds United",
-      "away": "Everton",
-      "homeId": 71,
-      "awayId": 13,
-      "kickoff": "2027-01-01T21:00:00+01:00",
-      "date": "2027-01-01",
-      "time": "21:00",
-      "league": "Premier League",
-      "leagueId": 8,
-      "status": "Half Time",
-      "scores": [
-        {
-          "description": "1ST_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "1ST_HALF",
-          "participant": "home",
-          "goals": 3
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "2ND_HALF",
-          "participant": "home",
-          "goals": 3
-        },
-        {
-          "description": "CURRENT",
-          "participant": "away",
-          "goals": 0
-        },
-        {
-          "description": "CURRENT",
-          "participant": "home",
-          "goals": 3
-        }
-      ],
-      "statistics": [
-        {
-          "type": "Corners",
-          "value": 1,
-          "participantId": 13
-        },
-        {
-          "type": "Corners",
-          "value": 5,
-          "participantId": 71
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 46,
-          "participantId": 13
-        },
-        {
-          "type": "Ball Possession %",
-          "value": 54,
-          "participantId": 71
-        }
-      ],
-      "source": "Sportmonks"
-    },
     {
       "fixtureId": 19722020,
       "home": "Brighton & Hove Albion",
@@ -470,21 +402,25 @@
       "scores": [],
       "statistics": [],
       "source": "Sportmonks"
+    },
+    {
+      "fixtureId": 19735071,
+      "home": "Borussia Dortmund",
+      "away": "FSV Mainz 05",
+      "homeId": 68,
+      "awayId": 794,
+      "kickoff": "2027-01-08T20:30:00+01:00",
+      "date": "2027-01-08",
+      "time": "20:30",
+      "league": "Bundesliga",
+      "leagueId": 82,
+      "status": "Not Started",
+      "scores": [],
+      "statistics": [],
+      "source": "Sportmonks"
     }
   ],
   "diagnostics": [
-    {
-      "date": "2027-01-01",
-      "count": 1,
-      "parsed": 1,
-      "pages": [
-        {
-          "page": 1,
-          "count": 1
-        }
-      ],
-      "ok": true
-    },
     {
       "date": "2027-01-02",
       "count": 11,
@@ -547,6 +483,18 @@
     },
     {
       "date": "2027-01-07",
+      "count": 1,
+      "parsed": 1,
+      "pages": [
+        {
+          "page": 1,
+          "count": 1
+        }
+      ],
+      "ok": true
+    },
+    {
+      "date": "2027-01-08",
       "count": 1,
       "parsed": 1,
       "pages": [
